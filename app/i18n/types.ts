@@ -26,7 +26,7 @@ export type SiteCopy = {
     language: string;
   };
   theme: {
-    /** Toggle button label */
+    /** Name of the dark mode toggle button; aria-pressed carries its on/off state */
     toggle: string;
   };
   /** Accessible name of the breadcrumb nav and its crumbs */
@@ -39,6 +39,8 @@ export type SiteCopy = {
   common: {
     copy: string;
     copied: string;
+    /** Shown when the clipboard is unavailable and the code text is selected instead */
+    copyFallback: string;
     /** e.g. "Updated" — followed by a date */
     updated: string;
     /** e.g. "Sources" — heading over cited links */
@@ -70,7 +72,8 @@ export type SiteCopy = {
     installLabel: string;
     /** One label and one note per install method, in the order brew, curl, npx */
     installTabs: { label: string; note: string }[];
-    addToChrome: string;
+    /** Primary button to the install guide (until the Web Store listing is live) */
+    installExtension: string;
     github: string;
     /** Accessible description of the demo video */
     videoLabel: string;
@@ -101,7 +104,7 @@ export type SiteCopy = {
       title: string;
       /** rich */
       body: string;
-      /** In order: speed, cost, tool calls, held publish. `detail` is rich. */
+      /** In order: speed, cost, tool calls, publishes sent. `detail` is rich. */
       stats: { value: string; label: string; detail: string }[];
       /** rich, links to the bench file */
       source: string;

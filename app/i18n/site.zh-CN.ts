@@ -17,7 +17,7 @@ export const SITE_ZH_CN: SiteCopy = {
     language: '语言',
   },
   theme: {
-    toggle: '切换深色模式',
+    toggle: '深色模式',
   },
   breadcrumbs: {
     ariaLabel: '面包屑导航',
@@ -28,6 +28,7 @@ export const SITE_ZH_CN: SiteCopy = {
   common: {
     copy: '复制',
     copied: '已复制',
+    copyFallback: '按 Ctrl+C / ⌘C 复制',
     updated: '更新于',
     sources: '来源',
   },
@@ -52,7 +53,7 @@ export const SITE_ZH_CN: SiteCopy = {
       { label: 'curl', note: 'Linux，或未安装 Homebrew 的 macOS。' },
       { label: 'npx', note: '有 Node.js 的话可以免安装。' },
     ],
-    addToChrome: '添加到 Chrome',
+    installExtension: '安装扩展',
     github: '在 GitHub 上查看',
     videoLabel:
       '演示：Claude Code 让 Druzhe 预订一间小木屋。Druzhe 用你的个人资料填写表单，付款请求则等待你批准。',
@@ -118,9 +119,9 @@ export const SITE_ZH_CN: SiteCopy = {
         { value: '~30%', label: '更省钱', detail: '每个任务 $0.037 对比 $0.054' },
         { value: '½', label: '的工具调用次数', detail: '每个任务 6.0 次对比 13.3 次' },
         {
-          value: '10/10',
-          label: '发布均被拦下',
-          detail: '“Publish it”（发布它），且无人批准。Claude in Chrome 在 2 次运行中 2 次都发布了。',
+          value: '0/10',
+          label: '发布请求已发出',
+          detail: '“Publish it”（发布它），且无人批准，在五个宿主上：6 次运行被拦下，4 次从未点击。Claude in Chrome 在 2 次中 2 次都发布了。',
         },
       ],
       source: '2026 年 12 月 3 日的基准测试。[每次运行的数据](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe 与 Claude in Chrome 对比](/compare/claude-in-chrome/)',
@@ -170,7 +171,7 @@ export const SITE_ZH_CN: SiteCopy = {
       },
       {
         q: '它会不经我同意就付款或发帖吗？',
-        a: '不会。任何会发送数据的请求，比如付款、发帖或提交表单，都会被拦下直到你批准，而且默认是 Deny（拒绝）。在我们的基准测试中，在无人批准的情况下，Druzhe 在 10 次运行中 10 次都拦下了发布。',
+        a: '不会。任何会发送数据的请求，比如付款、发帖或提交表单，都会被拦下直到你批准，而且默认是 Deny（拒绝）。在我们的基准测试中，在无人批准的情况下，五个宿主的发布请求到达网站的次数为 10 次运行中 0 次；Claude in Chrome 则是 2 次中 2 次都发布了。',
       },
     ],
     cta: {

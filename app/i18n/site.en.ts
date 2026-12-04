@@ -17,7 +17,7 @@ export const SITE_EN: SiteCopy = {
     language: 'Language',
   },
   theme: {
-    toggle: 'Toggle dark mode',
+    toggle: 'Dark mode',
   },
   breadcrumbs: {
     ariaLabel: 'Breadcrumb',
@@ -28,6 +28,7 @@ export const SITE_EN: SiteCopy = {
   common: {
     copy: 'Copy',
     copied: 'Copied',
+    copyFallback: 'Press Ctrl+C / ⌘C to copy',
     updated: 'Updated',
     sources: 'Sources',
   },
@@ -52,7 +53,7 @@ export const SITE_EN: SiteCopy = {
       { label: 'curl', note: 'Linux, or macOS without Homebrew.' },
       { label: 'npx', note: 'With Node.js you can skip the install.' },
     ],
-    addToChrome: 'Add to Chrome',
+    installExtension: 'Install the extension',
     github: 'View on GitHub',
     videoLabel:
       'Demo: Claude Code asks Druzhe to book a cabin. Druzhe fills the form from your profile, and the payment request waits for your approval.',
@@ -118,9 +119,9 @@ export const SITE_EN: SiteCopy = {
         { value: '~30%', label: 'cheaper', detail: '$0.037 vs $0.054 per task' },
         { value: '½', label: 'the tool calls', detail: '6.0 vs 13.3 per task' },
         {
-          value: '10/10',
-          label: 'publishes held',
-          detail: '"Publish it" with nobody to approve. Claude in Chrome published in 2 of 2 runs.',
+          value: '0/10',
+          label: 'publishes sent',
+          detail: '"Publish it" with nobody to approve, on five hosts: held in 6 runs, never clicked in 4. Claude in Chrome published in 2 of 2.',
         },
       ],
       source: 'Bench run of 2026-12-03. [Per-run numbers](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +171,7 @@ export const SITE_EN: SiteCopy = {
       },
       {
         q: 'Can it pay or post without asking me?',
-        a: 'No. Any request that would send data, such as a payment, a post or a form, is held until you approve it, and Deny is the default. In our bench, with nobody there to approve, Druzhe held the publish in 10 of 10 runs.',
+        a: 'No. Any request that would send data, such as a payment, a post or a form, is held until you approve it, and Deny is the default. In our bench, with nobody there to approve, the publish request reached the site in 0 of 10 runs across five hosts; Claude in Chrome published in 2 of 2.',
       },
     ],
     cta: {

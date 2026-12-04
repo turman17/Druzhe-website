@@ -17,7 +17,7 @@ export const SITE_JA: SiteCopy = {
     language: '言語',
   },
   theme: {
-    toggle: 'ダークモードを切り替え',
+    toggle: 'ダークモード',
   },
   breadcrumbs: {
     ariaLabel: 'パンくずリスト',
@@ -28,6 +28,7 @@ export const SITE_JA: SiteCopy = {
   common: {
     copy: 'コピー',
     copied: 'コピーしました',
+    copyFallback: 'Ctrl+C / ⌘C を押してコピー',
     updated: '更新日',
     sources: '出典',
   },
@@ -52,7 +53,7 @@ export const SITE_JA: SiteCopy = {
       { label: 'curl', note: 'Linux、またはHomebrewのないmacOS向け。' },
       { label: 'npx', note: 'Node.jsがあればインストールは不要です。' },
     ],
-    addToChrome: 'Chromeに追加',
+    installExtension: '拡張機能をインストール',
     github: 'GitHubで見る',
     videoLabel:
       'デモ：Claude CodeがDruzheにキャビンの予約を依頼します。Druzheはプロフィールからフォームを入力し、支払いのリクエストはあなたの承認を待ちます。',
@@ -118,9 +119,9 @@ export const SITE_JA: SiteCopy = {
         { value: '~30%', label: '低コスト', detail: '1タスクあたり$0.037 vs $0.054' },
         { value: '½', label: 'のツール呼び出し', detail: '1タスクあたり6.0回 vs 13.3回' },
         {
-          value: '10/10',
-          label: '公開を保留',
-          detail: '承認する人がいない状態で「Publish it」（公開して）。Claude in Chromeは2回中2回公開しました。',
+          value: '0/10',
+          label: '公開を送信',
+          detail: '承認する人がいない状態で「Publish it」（公開して）、5つのホストで：保留6回、クリックされず4回。Claude in Chromeは2回中2回公開しました。',
         },
       ],
       source: '2026年12月3日のベンチ実行。[実行ごとの数値](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +171,7 @@ export const SITE_JA: SiteCopy = {
       },
       {
         q: '確認なしで支払いや投稿をすることはありますか？',
-        a: 'いいえ。支払い、投稿、フォームなどデータを送るリクエストはすべて、あなたが承認するまで保留され、デフォルトはDeny（拒否）です。私たちのベンチでは、承認する人がいない状態で、Druzheは10回中10回公開を保留しました。',
+        a: 'いいえ。支払い、投稿、フォームなどデータを送るリクエストはすべて、あなたが承認するまで保留され、デフォルトはDeny（拒否）です。私たちのベンチでは、承認する人がいない状態で、5つのホストを通じて公開リクエストがサイトに届いたのは10回中0回でした。Claude in Chromeは2回中2回公開しました。',
       },
     ],
     cta: {

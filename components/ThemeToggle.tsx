@@ -1,19 +1,34 @@
 'use client';
 
+import { useEffect, useState } from 'react';
+
 /** Flips between light and dark and remembers the choice; the first visit follows the system. */
 export default function ThemeToggle({ label }: { label: string }) {
+  // Unknown until hydration: the server can't see the stored or system theme
+  const [dark, setDark] = useState<boolean | null>(null);
+
+  useEffect(() => {
+    setDark(currentTheme() === 'dark');
+  }, []);
+
   function toggle() {
-    const root = document.documentElement;
-    const current = root.dataset.theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-    const next = current === 'dark' ? 'light' : 'dark';
-    root.dataset.theme = next;
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    setDark(next === 'dark');
     try {
       localStorage.setItem('theme', next);
     } catch {}
   }
 
   return (
-    <button type="button" className="icon-btn theme-toggle" onClick={toggle} aria-label={label} title={label}>
+    <button
+      type="button"
+      className="icon-btn theme-toggle"
+      onClick={toggle}
+      aria-label={label}
+      aria-pressed={dark ?? undefined}
+      title={label}
+    >
       <svg className="i-moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" />
       </svg>
@@ -23,4 +38,8 @@ export default function ThemeToggle({ label }: { label: string }) {
       </svg>
     </button>
   );
+}
+
+function currentTheme() {
+  return document.documentElement.dataset.theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 }

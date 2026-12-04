@@ -17,7 +17,7 @@ export const SITE_FR: SiteCopy = {
     language: 'Langue',
   },
   theme: {
-    toggle: 'Basculer le mode sombre',
+    toggle: 'Mode sombre',
   },
   breadcrumbs: {
     ariaLabel: 'Fil d’Ariane',
@@ -28,6 +28,7 @@ export const SITE_FR: SiteCopy = {
   common: {
     copy: 'Copier',
     copied: 'Copié',
+    copyFallback: 'Appuyez sur Ctrl+C / ⌘C pour copier',
     updated: 'Mis à jour',
     sources: 'Sources',
   },
@@ -52,7 +53,7 @@ export const SITE_FR: SiteCopy = {
       { label: 'curl', note: 'Linux, ou macOS sans Homebrew.' },
       { label: 'npx', note: 'Avec Node.js, vous pouvez vous passer d’installation.' },
     ],
-    addToChrome: 'Ajouter à Chrome',
+    installExtension: 'Installer l’extension',
     github: 'Voir sur GitHub',
     videoLabel:
       'Démo : Claude Code demande à Druzhe de réserver un chalet. Druzhe remplit le formulaire à partir de votre profil, et la demande de paiement attend votre accord.',
@@ -118,9 +119,9 @@ export const SITE_FR: SiteCopy = {
         { value: '~30%', label: 'moins cher', detail: '$0.037 contre $0.054 par tâche' },
         { value: '½', label: 'des appels d’outils', detail: '6.0 contre 13.3 par tâche' },
         {
-          value: '10/10',
-          label: 'publications retenues',
-          detail: '« Publish it » (publie-le) sans personne pour approuver. Claude in Chrome a publié dans 2 exécutions sur 2.',
+          value: '0/10',
+          label: 'publications envoyées',
+          detail: '« Publish it » (publie-le) sans personne pour approuver, sur cinq hôtes : retenue dans 6 exécutions, jamais cliquée dans 4. Claude in Chrome a publié dans 2 sur 2.',
         },
       ],
       source: 'Benchmark du 2026-12-03. [Chiffres par exécution](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +171,7 @@ export const SITE_FR: SiteCopy = {
       },
       {
         q: 'Peut-il payer ou publier sans me demander ?',
-        a: 'Non. Toute requête qui enverrait des données, comme un paiement, une publication ou un formulaire, est retenue jusqu’à ce que vous l’approuviez, et Deny (refuser) est le choix par défaut. Dans notre benchmark, sans personne pour approuver, Druzhe a retenu la publication dans 10 exécutions sur 10.',
+        a: 'Non. Toute requête qui enverrait des données, comme un paiement, une publication ou un formulaire, est retenue jusqu’à ce que vous l’approuviez, et Deny (refuser) est le choix par défaut. Dans notre benchmark, sur cinq hôtes et sans personne pour approuver, la requête de publication a atteint le site dans 0 exécution sur 10 ; Claude in Chrome a publié dans 2 exécutions sur 2.',
       },
     ],
     cta: {

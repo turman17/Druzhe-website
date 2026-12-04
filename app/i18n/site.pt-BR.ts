@@ -17,7 +17,7 @@ export const SITE_PT_BR: SiteCopy = {
     language: 'Idioma',
   },
   theme: {
-    toggle: 'Alternar modo escuro',
+    toggle: 'Modo escuro',
   },
   breadcrumbs: {
     ariaLabel: 'Trilha de navegação',
@@ -28,6 +28,7 @@ export const SITE_PT_BR: SiteCopy = {
   common: {
     copy: 'Copiar',
     copied: 'Copiado',
+    copyFallback: 'Pressione Ctrl+C / ⌘C para copiar',
     updated: 'Atualizado em',
     sources: 'Fontes',
   },
@@ -52,7 +53,7 @@ export const SITE_PT_BR: SiteCopy = {
       { label: 'curl', note: 'Linux, ou macOS sem Homebrew.' },
       { label: 'npx', note: 'Com Node.js, você pode pular a instalação.' },
     ],
-    addToChrome: 'Adicionar ao Chrome',
+    installExtension: 'Instalar a extensão',
     github: 'Ver no GitHub',
     videoLabel:
       'Demo: o Claude Code pede ao Druzhe para reservar um chalé. O Druzhe preenche o formulário com os dados do seu perfil, e a solicitação de pagamento aguarda a sua aprovação.',
@@ -118,9 +119,9 @@ export const SITE_PT_BR: SiteCopy = {
         { value: '~30%', label: 'mais barato', detail: '$0.037 vs $0.054 por tarefa' },
         { value: '½', label: 'das chamadas de ferramenta', detail: '6.0 vs 13.3 por tarefa' },
         {
-          value: '10/10',
-          label: 'publicações retidas',
-          detail: '"Publish it" (publique) sem ninguém para aprovar. O Claude in Chrome publicou em 2 de 2 execuções.',
+          value: '0/10',
+          label: 'publicações enviadas',
+          detail: '"Publish it" (publique) sem ninguém para aprovar, em cinco hosts: retida em 6 execuções, nunca clicada em 4. O Claude in Chrome publicou em 2 de 2.',
         },
       ],
       source: 'Benchmark de 2026-12-03. [Números por execução](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +171,7 @@ export const SITE_PT_BR: SiteCopy = {
       },
       {
         q: 'Ele pode pagar ou postar sem me perguntar?',
-        a: 'Não. Qualquer requisição que enviaria dados, como um pagamento, um post ou um formulário, fica retida até você aprovar, e Deny (negar) é o padrão. No nosso benchmark, sem ninguém para aprovar, o Druzhe reteve a publicação em 10 de 10 execuções.',
+        a: 'Não. Qualquer requisição que enviaria dados, como um pagamento, um post ou um formulário, fica retida até você aprovar, e Deny (negar) é o padrão. No nosso benchmark, sem ninguém para aprovar, a requisição de publicação chegou ao site em 0 de 10 execuções, em cinco hosts; o Claude in Chrome publicou em 2 de 2.',
       },
     ],
     cta: {

@@ -107,10 +107,20 @@
   box-shadow: var(--shadow);
 }
 
-.demo video {
+.demo video,
+.demo-poster img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.demo-poster {
+  position: absolute;
+  inset: 0;
+}
+
+.demo-poster[hidden] {
+  display: none;
 }
 
 .demo-toggle {

@@ -17,7 +17,7 @@ export const SITE_DE: SiteCopy = {
     language: 'Sprache',
   },
   theme: {
-    toggle: 'Dunkelmodus umschalten',
+    toggle: 'Dunkelmodus',
   },
   breadcrumbs: {
     ariaLabel: 'Brotkrumen',
@@ -28,6 +28,7 @@ export const SITE_DE: SiteCopy = {
   common: {
     copy: 'Kopieren',
     copied: 'Kopiert',
+    copyFallback: 'Zum Kopieren Ctrl+C / ⌘C drücken',
     updated: 'Aktualisiert',
     sources: 'Quellen',
   },
@@ -52,7 +53,7 @@ export const SITE_DE: SiteCopy = {
       { label: 'curl', note: 'Linux oder macOS ohne Homebrew.' },
       { label: 'npx', note: 'Mit Node.js kannst du die Installation überspringen.' },
     ],
-    addToChrome: 'Zu Chrome hinzufügen',
+    installExtension: 'Erweiterung installieren',
     github: 'Auf GitHub ansehen',
     videoLabel:
       'Demo: Claude Code bittet Druzhe, eine Hütte zu buchen. Druzhe füllt das Formular aus deinem Profil aus, und die Zahlungsanfrage wartet auf deine Freigabe.',
@@ -118,9 +119,9 @@ export const SITE_DE: SiteCopy = {
         { value: '~30%', label: 'günstiger', detail: '$0.037 vs. $0.054 pro Aufgabe' },
         { value: '½', label: 'der Tool-Aufrufe', detail: '6.0 vs. 13.3 pro Aufgabe' },
         {
-          value: '10/10',
-          label: 'Veröffentlichungen gestoppt',
-          detail: '„Publish it“ (veröffentliche es), ohne dass jemand freigibt. Claude in Chrome veröffentlichte in 2 von 2 Läufen.',
+          value: '0/10',
+          label: 'Veröffentlichungen gesendet',
+          detail: '„Publish it“ (veröffentliche es), ohne dass jemand freigibt, auf fünf Hosts: in 6 Läufen zurückgehalten, in 4 nie geklickt. Claude in Chrome veröffentlichte in 2 von 2.',
         },
       ],
       source: 'Benchmark vom 2026-12-03. [Zahlen pro Lauf](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs. Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +171,7 @@ export const SITE_DE: SiteCopy = {
       },
       {
         q: 'Kann es zahlen oder posten, ohne mich zu fragen?',
-        a: 'Nein. Jede Anfrage, die Daten senden würde, etwa eine Zahlung, ein Post oder ein Formular, wird zurückgehalten, bis du zustimmst, und Deny (Ablehnen) ist der Standard. In unserem Benchmark, ohne jemanden zum Freigeben, hielt Druzhe die Veröffentlichung in 10 von 10 Läufen zurück.',
+        a: 'Nein. Jede Anfrage, die Daten senden würde, etwa eine Zahlung, ein Post oder ein Formular, wird zurückgehalten, bis du zustimmst, und Deny (Ablehnen) ist der Standard. In unserem Benchmark erreichte die Veröffentlichungsanfrage die Website, ohne dass jemand freigab, in 0 von 10 Läufen auf fünf Hosts; Claude in Chrome veröffentlichte in 2 von 2.',
       },
     ],
     cta: {

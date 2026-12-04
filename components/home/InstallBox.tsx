@@ -9,10 +9,11 @@ type Props = {
   tabs: { label: string; note: string }[];
   copy: string;
   copied: string;
+  fallback: string;
 };
 
 /** Install command with brew / curl / npx tabs (WAI-ARIA tabs, arrow keys move between them). */
-export default function InstallBox({ label, tabs, copy, copied }: Props) {
+export default function InstallBox({ label, tabs, copy, copied, fallback }: Props) {
   const id = useId();
   const [active, setActive] = useState(0);
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -51,7 +52,7 @@ export default function InstallBox({ label, tabs, copy, copied }: Props) {
       <div role="tabpanel" id={`${id}-panel`} aria-labelledby={`${id}-tab-${active}`}>
         <div className="cmd">
           <code tabIndex={0}>{COMMANDS[active]}</code>
-          <CopyButton text={COMMANDS[active]} copy={copy} copied={copied} />
+          <CopyButton text={COMMANDS[active]} copy={copy} copied={copied} fallback={fallback} />
         </div>
         <p className="install-note">{tabs[active].note}</p>
       </div>

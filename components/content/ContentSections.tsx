@@ -28,14 +28,14 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
       );
     }
     case 'code': {
-      const { copy, copied } = getSiteCopy(locale).common;
+      const { copy, copied, copyFallback } = getSiteCopy(locale).common;
       return (
         <div className={styles.codeBlock}>
           {/* tabIndex: wide code scrolls sideways on phones, so keyboard users must be able to reach it */}
           <pre className="code" data-lang={block.lang} tabIndex={0}>
             <code>{block.code}</code>
           </pre>
-          <CopyButton text={block.code} copy={copy} copied={copied} />
+          <CopyButton text={block.code} copy={copy} copied={copied} fallback={copyFallback} />
         </div>
       );
     }

@@ -17,7 +17,7 @@ export const SITE_ES: SiteCopy = {
     language: 'Idioma',
   },
   theme: {
-    toggle: 'Cambiar modo oscuro',
+    toggle: 'Modo oscuro',
   },
   breadcrumbs: {
     ariaLabel: 'Ruta de navegación',
@@ -28,6 +28,7 @@ export const SITE_ES: SiteCopy = {
   common: {
     copy: 'Copiar',
     copied: 'Copiado',
+    copyFallback: 'Pulsa Ctrl+C / ⌘C para copiar',
     updated: 'Actualizado',
     sources: 'Fuentes',
   },
@@ -52,7 +53,7 @@ export const SITE_ES: SiteCopy = {
       { label: 'curl', note: 'Linux, o macOS sin Homebrew.' },
       { label: 'npx', note: 'Con Node.js puedes saltarte la instalación.' },
     ],
-    addToChrome: 'Añadir a Chrome',
+    installExtension: 'Instalar la extensión',
     github: 'Ver en GitHub',
     videoLabel:
       'Demo: Claude Code le pide a Druzhe que reserve una cabaña. Druzhe rellena el formulario con tu perfil y la solicitud de pago espera tu aprobación.',
@@ -118,9 +119,9 @@ export const SITE_ES: SiteCopy = {
         { value: '~30%', label: 'más barato', detail: '$0.037 vs $0.054 por tarea' },
         { value: '½', label: 'de llamadas a herramientas', detail: '6.0 vs 13.3 por tarea' },
         {
-          value: '10/10',
-          label: 'publicaciones retenidas',
-          detail: '«Publish it» (publícalo) sin nadie que apruebe. Claude in Chrome publicó en 2 de 2 ejecuciones.',
+          value: '0/10',
+          label: 'publicaciones enviadas',
+          detail: '«Publish it» (publícalo) sin nadie que apruebe, en cinco hosts: retenida en 6 ejecuciones, sin pulsar nunca en 4. Claude in Chrome publicó en 2 de 2.',
         },
       ],
       source: 'Benchmark del 2026-12-03. [Resultados por ejecución](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +171,7 @@ export const SITE_ES: SiteCopy = {
       },
       {
         q: '¿Puede pagar o publicar sin preguntarme?',
-        a: 'No. Cualquier solicitud que enviaría datos, como un pago, una publicación o un formulario, queda retenida hasta que la apruebes, y Deny (denegar) es la opción por defecto. En nuestro benchmark, sin nadie para aprobar, Druzhe retuvo la publicación en 10 de 10 ejecuciones.',
+        a: 'No. Cualquier solicitud que enviaría datos, como un pago, una publicación o un formulario, queda retenida hasta que la apruebes, y Deny (denegar) es la opción por defecto. En nuestro benchmark, sin nadie para aprobar, la solicitud de publicación llegó al sitio en 0 de 10 ejecuciones en cinco hosts; Claude in Chrome publicó en 2 de 2.',
       },
     ],
     cta: {

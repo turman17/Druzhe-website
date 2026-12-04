@@ -5,7 +5,10 @@ test('theme toggle flips the scheme and survives a reload', async ({ page }) => 
   await page.goto('');
   const bg = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
   const light = await bg();
-  await page.getByRole('button', { name: 'Toggle dark mode' }).click();
+  const toggle = page.getByRole('button', { name: 'Dark mode' });
+  await expect(toggle).toHaveAttribute('aria-pressed', 'false');
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-pressed', 'true');
   expect(await page.getAttribute('html', 'data-theme')).toBe('dark');
   expect(await bg()).not.toBe(light);
   await page.reload();
@@ -46,7 +49,7 @@ test('keyboard alone works the language menu, install tabs, copy, FAQ and theme 
   await expect(lang).not.toHaveAttribute('open', '');
   await expect(lang.locator('summary')).toBeFocused();
 
-  await page.getByRole('button', { name: 'Toggle dark mode' }).focus();
+  await page.getByRole('button', { name: 'Dark mode' }).focus();
   await page.keyboard.press('Enter');
   expect(await page.getAttribute('html', 'data-theme')).toBe('dark');
 
@@ -66,4 +69,16 @@ test('keyboard alone works the language menu, install tabs, copy, FAQ and theme 
   await faq.locator('summary').focus();
   await page.keyboard.press('Enter');
   await expect(faq).toHaveAttribute('open', '');
+});
+
+test('copy falls back to selecting the command when the clipboard is blocked', async ({ page }) => {
+  await page.addInitScript(() => {
+    navigator.clipboard.writeText = () => Promise.reject(new Error('blocked'));
+  });
+  await page.goto('');
+  const btn = page.locator('.install .copy-btn').first();
+  await btn.click();
+  await expect(btn).toHaveText('Press Ctrl+C / ⌘C to copy');
+  const code = await page.locator('.install .cmd code').first().textContent();
+  expect(await page.evaluate(() => getSelection()?.toString())).toBe(code);
 });

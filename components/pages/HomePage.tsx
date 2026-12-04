@@ -6,13 +6,16 @@ import DemoVideo from '@/components/home/DemoVideo';
 import HeldRequest from '@/components/home/HeldRequest';
 import InstallBox from '@/components/home/InstallBox';
 import Shot from '@/components/home/Shot';
+import { localizeLinks } from '@/components/content/ContentSections';
 import '@/components/home/home.css';
 import { getSiteCopy } from '@/app/i18n';
 import { localeHref, type Locale } from '@/app/i18n/locales';
-import { BASE_PATH, REPO_URL } from '@/app/site';
+import { BASE_PATH, CHROME_STORE_URL, REPO_URL } from '@/app/site';
 import { faqPage, organization, softwareApplication } from '@/app/seo/jsonld';
 
-const POSTER = `${BASE_PATH}/assets/demo-poster-1280.avif`;
+/** Demo poster in both widths; DemoVideo shows it as a responsive <picture> (the LCP image). */
+const poster = (ext: 'avif' | 'webp') => `${BASE_PATH}/assets/demo-poster-640.${ext} 640w, ${BASE_PATH}/assets/demo-poster-1280.${ext} 1280w`;
+const POSTER_SIZES = '(min-width: 1120px) 1088px, calc(100vw - 2rem)';
 const AGENTS = ['Claude Code', 'Codex', 'Gemini CLI', 'Antigravity', 'Cursor', 'VS Code'];
 
 /** Druzhe vs Claude in Chrome (both Sonnet) from docs/bench/2026-12-03-v2-matrix.md, for the first three stats. */
@@ -26,10 +29,18 @@ export default function HomePage({ locale }: { locale: Locale }) {
   const copy = getSiteCopy(locale);
   const c = copy.home;
   // Copy links to site paths like (/privacy/); point them at this locale under the base path
-  const local = (text: string) => text.replace(/\]\(\//g, `](${localeHref(locale, '/')}`);
-  preload(POSTER, { as: 'image', fetchPriority: 'high' });
+  const local = (text: string) => localizeLinks(text, locale);
+  const extensionHref = CHROME_STORE_URL || localeHref(locale, '/docs/install/');
+  // Only browsers that take the <picture>'s AVIF source fetch this; the rest load the WebP <img>
+  preload(`${BASE_PATH}/assets/demo-poster-1280.avif`, {
+    as: 'image',
+    type: 'image/avif',
+    imageSrcSet: poster('avif'),
+    imageSizes: POSTER_SIZES,
+    fetchPriority: 'high',
+  });
 
-  const install = <InstallBox label={c.installLabel} tabs={c.installTabs} copy={copy.common.copy} copied={copy.common.copied} />;
+  const install = <InstallBox label={c.installLabel} tabs={c.installTabs} copy={copy.common.copy} copied={copy.common.copied} fallback={copy.common.copyFallback} />;
 
   return (
     <PageShell locale={locale} path="/">
@@ -43,8 +54,8 @@ export default function HomePage({ locale }: { locale: Locale }) {
           </p>
           {install}
           <div className="home-actions">
-            <a className="btn btn-primary" href={localeHref(locale, '/docs/install/')}>
-              {c.addToChrome}
+            <a className="btn btn-primary" href={extensionHref}>
+              {c.installExtension}
             </a>
             <a className="btn btn-secondary" href={REPO_URL} rel="noopener">
               <GitHubMark />
@@ -53,7 +64,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
           </div>
         </div>
         <div className="wrap">
-          <DemoVideo poster={POSTER} label={c.videoLabel} play={c.videoPlay} pause={c.videoPause} />
+          <DemoVideo poster={{ avif: poster('avif'), webp: poster('webp'), sizes: POSTER_SIZES }} label={c.videoLabel} play={c.videoPlay} pause={c.videoPause} />
         </div>
       </section>
 
@@ -67,7 +78,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
           ))}
         </ul>
         <p className="works-more">
-          <Rich text={c.worksWithMore} />
+          <Rich text={local(c.worksWithMore)} />
         </p>
       </section>
 
@@ -186,8 +197,8 @@ export default function HomePage({ locale }: { locale: Locale }) {
           </p>
           {install}
           <div className="home-actions">
-            <a className="btn btn-primary" href={localeHref(locale, '/docs/install/')}>
-              {c.addToChrome}
+            <a className="btn btn-primary" href={extensionHref}>
+              {c.installExtension}
             </a>
             <a className="btn btn-secondary" href={REPO_URL} rel="noopener">
               <GitHubMark />

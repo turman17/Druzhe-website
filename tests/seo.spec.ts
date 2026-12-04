@@ -1,5 +1,5 @@
 import { expect, test, type APIRequestContext } from '@playwright/test';
-import { LOCALES } from '../app/i18n/locales';
+import { LOCALES, languageAlternates } from '../app/i18n/locales';
 import { BASE_PATH } from '../app/site';
 import { PROD, SITE_PAGES, expectedSchemaTypes } from './helpers';
 
@@ -60,8 +60,8 @@ for (const p of SITE_PAGES) {
     const hreflangs = await page.$$eval('link[rel="alternate"][hreflang]', (ls) =>
       ls.map((l) => [l.getAttribute('hreflang'), l.getAttribute('href')]),
     );
+    expect(Object.fromEntries(hreflangs), 'hreflang map').toEqual(languageAlternates(p.path));
     expect(hreflangs.length, 'hreflang count').toBe(LOCALES.length + 1);
-    expect(hreflangs).toContainEqual(['x-default', PROD + p.path]);
 
     const og = (await page.getAttribute('meta[property="og:image"]', 'content')) ?? '';
     expect(og.startsWith(PROD), `og:image under ${PROD}: ${og}`).toBe(true);
@@ -79,6 +79,8 @@ for (const p of SITE_PAGES) {
     for (const t of expectedSchemaTypes(p.path)) expect(types, 'JSON-LD types').toContain(t);
 
     const hrefs = await page.$$eval('a[href]', (as) => as.map((a) => a.getAttribute('href')!));
+    const unprefixed = hrefs.filter((h) => h.startsWith('/') && !h.startsWith(`${BASE_PATH}/`));
+    expect(unprefixed, `site links missing ${BASE_PATH}/`).toEqual([]);
     const internal = [...new Set(hrefs.filter((h) => h.startsWith(`${BASE_PATH}/`)).map((h) => h.split('#')[0]))];
     for (const href of internal) {
       expect(await statusOf(request, new URL(href, baseURL).href), `link ${href}`).toBe(200);

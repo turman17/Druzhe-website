@@ -23,12 +23,13 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Configure Pages (injects basePath for the project site)
-        uses: actions/configure-pages@v5
-        with:
-          static_site_generator: next
+      # basePath is set in next.config.mjs, so Pages must not inject its own
+      - uses: actions/configure-pages@v5
       - run: npm ci
-      - run: npm run build
+      - run: npx tsc --noEmit
+      - run: npx playwright install --with-deps chromium
+      # Builds out/ (playwright.config.ts webServer), serves it and tests it; the tested out/ is what ships
+      - run: npm test
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out

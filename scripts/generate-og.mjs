@@ -21,7 +21,7 @@ function cardText(locale, og) {
   const site = getSiteCopy(locale);
   const [kind, ...rest] = og.split('-');
   const slug = rest.join('-');
-  if (kind === 'home') return { title: site.home.heroTitle, kicker: 'npx -y druzhe@latest mcp' };
+  if (kind === 'home') return { title: site.home.heroTitle, kicker: 'npx -y druzhe' };
   if (kind === 'compare') return { title: getCompare(locale, slug).title, kicker: site.nav.compare };
   if (kind === 'docs') return { title: getDoc(locale, slug).title, kicker: site.nav.docs };
   return { title: getPrivacy(locale).title, kicker: site.footer.privacy };

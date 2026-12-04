@@ -17,7 +17,7 @@ export const SITE_KO: SiteCopy = {
     language: '언어',
   },
   theme: {
-    toggle: '다크 모드 전환',
+    toggle: '다크 모드',
   },
   breadcrumbs: {
     ariaLabel: '현재 위치',
@@ -28,6 +28,7 @@ export const SITE_KO: SiteCopy = {
   common: {
     copy: '복사',
     copied: '복사됨',
+    copyFallback: 'Ctrl+C / ⌘C를 눌러 복사',
     updated: '업데이트',
     sources: '출처',
   },
@@ -52,7 +53,7 @@ export const SITE_KO: SiteCopy = {
       { label: 'curl', note: 'Linux, 또는 Homebrew가 없는 macOS.' },
       { label: 'npx', note: 'Node.js가 있으면 설치 없이 바로 실행할 수 있습니다.' },
     ],
-    addToChrome: 'Chrome에 추가',
+    installExtension: '확장 프로그램 설치',
     github: 'GitHub에서 보기',
     videoLabel:
       '데모: Claude Code가 Druzhe에 오두막 예약을 맡깁니다. Druzhe가 프로필 정보로 양식을 채우고, 결제 요청은 승인을 기다립니다.',
@@ -118,9 +119,9 @@ export const SITE_KO: SiteCopy = {
         { value: '~30%', label: '더 저렴함', detail: '작업당 $0.037 vs $0.054' },
         { value: '½', label: '도구 호출 수', detail: '작업당 6.0회 vs 13.3회' },
         {
-          value: '10/10',
-          label: '게시 보류',
-          detail: '승인할 사람이 없는 상태에서 “Publish it”(게시해 줘). Claude in Chrome은 2회 중 2회 게시했습니다.',
+          value: '0/10',
+          label: '게시 전송',
+          detail: '승인할 사람이 없는 상태에서 “Publish it”(게시해 줘), 다섯 호스트 기준: 6회는 보류, 4회는 클릭 안 됨. Claude in Chrome은 2회 중 2회 게시했습니다.',
         },
       ],
       source: '2026년 12월 3일 벤치마크. [실행별 수치](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +171,7 @@ export const SITE_KO: SiteCopy = {
       },
       {
         q: '묻지 않고 결제하거나 게시할 수 있나요?',
-        a: '아니요. 결제, 게시, 양식처럼 데이터를 전송하는 요청은 승인할 때까지 보류되며, 기본값은 Deny(거부)입니다. 저희 벤치마크에서 승인할 사람이 없는 상태로 실행했을 때 Druzhe는 10회 중 10회 게시를 보류했습니다.',
+        a: '아니요. 결제, 게시, 양식처럼 데이터를 전송하는 요청은 승인할 때까지 보류되며, 기본값은 Deny(거부)입니다. 저희 벤치마크에서 승인할 사람이 없는 상태로 실행했을 때, 다섯 호스트에 걸쳐 10회 중 0회 게시 요청이 사이트에 도달했고, Claude in Chrome은 2회 중 2회 게시했습니다.',
       },
     ],
     cta: {

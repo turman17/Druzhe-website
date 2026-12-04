@@ -30,7 +30,7 @@ export default function ComparePage({ locale, slug }: { locale: Locale; slug: Co
         <Breadcrumbs locale={locale} items={[{ name: copy.breadcrumbs.home, href: localeHref(locale, '/') }, { name: c.title }]} />
         <h1>{c.title}</h1>
         <p className="lede">
-          <Rich text={c.lede} />
+          <Rich text={localizeLinks(c.lede, locale)} />
         </p>
         <p className="meta">
           {c.comparedOn} <time dateTime={c.dateModified}>{formatDate(c.dateModified, locale)}</time>
@@ -48,9 +48,9 @@ export default function ComparePage({ locale, slug }: { locale: Locale; slug: Co
             <tbody>
               {c.table.rows.map((r) => (
                 <tr key={r.feature}>
-                  <th scope="row"><Rich text={r.feature} /></th>
-                  <td><Rich text={r.druzhe} /></td>
-                  <td><Rich text={r.other} /></td>
+                  <th scope="row"><Rich text={localizeLinks(r.feature, locale)} /></th>
+                  <td><Rich text={localizeLinks(r.druzhe, locale)} /></td>
+                  <td><Rich text={localizeLinks(r.other, locale)} /></td>
                 </tr>
               ))}
             </tbody>
