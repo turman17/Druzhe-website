@@ -2,13 +2,13 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import PageShell from '@/components/PageShell';
 import Rich from '@/components/Rich';
-import Sections from '@/components/Sections';
+import ContentSections from '@/components/content/ContentSections';
 import { getPrivacy } from '@/app/content';
 import { getSiteCopy } from '@/app/i18n';
 import { formatDate, localeHref, localeUrl, type Locale } from '@/app/i18n/locales';
 import { breadcrumbList } from '@/app/seo/jsonld';
 
-/** Privacy policy. Placeholder layout; C1 fills it. */
+/** Privacy policy, from the app repo's docs/privacy.md. */
 export default function PrivacyPage({ locale }: { locale: Locale }) {
   const copy = getSiteCopy(locale);
   const c = getPrivacy(locale);
@@ -31,7 +31,7 @@ export default function PrivacyPage({ locale }: { locale: Locale }) {
         <p className="meta">
           {copy.common.updated} <time dateTime={c.dateModified}>{formatDate(c.dateModified, locale)}</time>
         </p>
-        <Sections sections={c.sections} />
+        <ContentSections sections={c.sections} locale={locale} />
       </article>
     </PageShell>
   );

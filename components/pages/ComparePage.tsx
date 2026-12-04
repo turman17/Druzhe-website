@@ -2,14 +2,15 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import PageShell from '@/components/PageShell';
 import Rich from '@/components/Rich';
-import Sections from '@/components/Sections';
+import ContentSections, { localizeLinks } from '@/components/content/ContentSections';
+import styles from '@/components/content/content.module.css';
 import { getCompare } from '@/app/content';
-import type { CompareSlug } from '@/app/content/types';
+import { COMPARE_SLUGS, type CompareSlug } from '@/app/content/types';
 import { getSiteCopy } from '@/app/i18n';
 import { formatDate, localeHref, localeUrl, type Locale } from '@/app/i18n/locales';
 import { breadcrumbList, faqPage } from '@/app/seo/jsonld';
 
-/** One compare page. Placeholder layout; C1 fills it. */
+/** One compare page: verdict, feature table, sections, FAQ, sources and the other comparisons. */
 export default function ComparePage({ locale, slug }: { locale: Locale; slug: CompareSlug }) {
   const copy = getSiteCopy(locale);
   const c = getCompare(locale, slug);
@@ -32,7 +33,7 @@ export default function ComparePage({ locale, slug }: { locale: Locale; slug: Co
           <Rich text={c.lede} />
         </p>
         <p className="meta">
-          {copy.common.updated} <time dateTime={c.dateModified}>{formatDate(c.dateModified, locale)}</time>
+          {c.comparedOn} <time dateTime={c.dateModified}>{formatDate(c.dateModified, locale)}</time>
         </p>
         <div className="table-wrap">
           <table>
@@ -55,14 +56,14 @@ export default function ComparePage({ locale, slug }: { locale: Locale; slug: Co
             </tbody>
           </table>
         </div>
-        <Sections sections={c.sections} />
+        <ContentSections sections={c.sections} locale={locale} />
         <section id="faq" aria-labelledby="faq-h">
           <h2 id="faq-h">{copy.home.faqTitle}</h2>
           {c.faq.map((f) => (
             <details key={f.q} className="faq">
               <summary>{f.q}</summary>
               <p>
-                <Rich text={f.a} />
+                <Rich text={localizeLinks(f.a, locale)} />
               </p>
             </details>
           ))}
@@ -73,6 +74,18 @@ export default function ComparePage({ locale, slug }: { locale: Locale; slug: Co
             {c.sources.map((s) => (
               <li key={s.url}>
                 <a href={s.url} rel="noopener">{s.label}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section id="related" aria-labelledby="related-h">
+          <h2 id="related-h">{c.related}</h2>
+          <ul className={styles.related}>
+            {COMPARE_SLUGS.filter((s) => s !== slug).map((s) => (
+              <li key={s}>
+                <a className="btn btn-secondary" href={localeHref(locale, `/compare/${s}/`)}>
+                  {getCompare(locale, s).title}
+                </a>
               </li>
             ))}
           </ul>
