@@ -35,7 +35,7 @@ export function softwareApplication(locale: Locale, description: string): JsonLd
     url: localeUrl(locale, ''),
     image: `${SITE_URL}assets/icon-512.png`,
     applicationCategory: 'DeveloperApplication',
-    operatingSystem: 'macOS, Linux, Windows',
+    operatingSystem: 'macOS, Linux',
     license: 'https://www.apache.org/licenses/LICENSE-2.0',
     isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
