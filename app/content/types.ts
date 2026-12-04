@@ -48,11 +48,17 @@ export type ComparePage = PageBase & {
   table: { caption: string; colFeature: string; rows: { feature: string; druzhe: string; other: string }[] };
   faq: { q: string; a: string }[];
   sources: Source[];
+  /** e.g. "Compared on" — followed by dateModified */
+  comparedOn: string;
+  /** Heading over links to the other compare pages */
+  related: string;
 };
 
 export type DocPage = PageBase & {
   /** Short label for nav lists, e.g. 'Install' */
   navLabel: string;
+  /** Table of contents heading, e.g. "On this page" */
+  toc: string;
 };
 
 export type PrivacyPage = PageBase;
