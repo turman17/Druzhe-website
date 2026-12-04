@@ -127,6 +127,15 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  /* Long compound words (de, uk) must never widen a 360 px screen. */
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+h1,
+h2,
+h3 {
+  overflow-wrap: anywhere;
 }
 
 main {
