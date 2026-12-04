@@ -62,9 +62,9 @@ export const SITE_JA: SiteCopy = {
     worksWithMore: 'のほか、`druzhe mcp` を実行できるMCPクライアントならどれでも使えます。',
     connected: {
       kicker: 'セットアップ',
-      title: 'エージェントと接続済み',
+      title: 'Connected to your agents（エージェントと接続済み）',
       body: 'インストーラーがClaude Code、Codex、Gemini CLI、Antigravityを見つけ、それぞれにDruzheのMCPサーバーとDruzheスキルを設定します。接続はダッシュボードからいつでも解除できます。ヘッドレス環境では `druzhe connect --yes`（`--print` で変更内容を確認できます）。',
-      imageAlt: 'インストール後のDruzheダッシュボード。「エージェントと接続済み」にClaude Code、Codex、Gemini CLIが表示されている',
+      imageAlt: 'インストール後のDruzheダッシュボード。「Connected to your agents」にClaude Code、Codex、Gemini CLIが表示されている',
     },
     steps: {
       kicker: '使い方',
@@ -90,11 +90,11 @@ export const SITE_JA: SiteCopy = {
       body: 'クリックで何かが送信されそうなとき、クリック自体は実行され、送信されるリクエストが保留されます。送信前に、メソッド、サイト、そして実際の値が入った全フィールドを確認できます。',
       youSee: 'あなたに見える内容',
       modelSees: 'モデルに見える内容',
-      held: '承認が必要',
-      deny: '拒否',
-      approve: '承認',
+      held: 'Needs approval',
+      deny: 'Deny',
+      approve: 'Approve',
       points: [
-        '**デフォルトは拒否。** 拒否すれば何も送信されません。',
+        '**デフォルトはDeny（拒否）。** Denyを選べば何も送信されません。',
         'ページを変えるだけのクリックは確認なしで実行されます。Druzheはどのボタンがデータを送るかを学習します。',
         'あなたの情報は `{{profile.key}}` プレースホルダーにローカルで入力されます。パスワードは表示されません。',
       ],
@@ -120,7 +120,7 @@ export const SITE_JA: SiteCopy = {
         {
           value: '10/10',
           label: '公開を保留',
-          detail: '承認する人がいない状態で「公開して」。Claude in Chromeは2回中2回公開しました。',
+          detail: '承認する人がいない状態で「Publish it」（公開して）。Claude in Chromeは2回中2回公開しました。',
         },
       ],
       source: '2026年12月3日のベンチ実行。[実行ごとの数値](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +170,7 @@ export const SITE_JA: SiteCopy = {
       },
       {
         q: '確認なしで支払いや投稿をすることはありますか？',
-        a: 'いいえ。支払い、投稿、フォームなどデータを送るリクエストはすべて、あなたが承認するまで保留され、デフォルトは拒否です。私たちのベンチでは、承認する人がいない状態で、Druzheは10回中10回公開を保留しました。',
+        a: 'いいえ。支払い、投稿、フォームなどデータを送るリクエストはすべて、あなたが承認するまで保留され、デフォルトはDeny（拒否）です。私たちのベンチでは、承認する人がいない状態で、Druzheは10回中10回公開を保留しました。',
       },
     ],
     cta: {

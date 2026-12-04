@@ -1,8 +1,10 @@
-// Serves out/ under /Druzhe-website/ like GitHub Pages does (directory index.html, 404.html on miss).
+// Serves out/ under /Druzhe-website/ like GitHub Pages does (directory index.html, 404.html on miss,
+// gzip for text types).
 // Usage: node scripts/serve-out.mjs [port]   (default 3005). Run `npm run build` first.
 import { createReadStream, existsSync, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
+import { createGzip } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const OUT = fileURLToPath(new URL('../out', import.meta.url));
@@ -32,6 +34,9 @@ createServer((req, res) => {
   const file = resolve(path);
   const status = file ? 200 : 404;
   const body = file ?? join(OUT, '404.html');
-  res.writeHead(status, { 'content-type': TYPES[extname(body)] ?? 'application/octet-stream' });
-  createReadStream(body).pipe(res);
+  const type = TYPES[extname(body)] ?? 'application/octet-stream';
+  const gzip = /^(text|application\/(json|xml|manifest)|image\/svg)/.test(type) && /gzip/.test(req.headers['accept-encoding'] ?? '');
+  res.writeHead(status, { 'content-type': type, ...(gzip && { 'content-encoding': 'gzip', vary: 'accept-encoding' }) });
+  const stream = createReadStream(body);
+  (gzip ? stream.pipe(createGzip()) : stream).pipe(res);
 }).listen(PORT, () => console.log(`http://localhost:${PORT}${BASE}/`));

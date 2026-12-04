@@ -45,7 +45,7 @@ export const SITE_EN: SiteCopy = {
     appDescription: 'A browser agent for your own Chrome that asks before anything leaves it.',
     heroTitle: 'A browser agent for your own Chrome that asks before anything leaves it',
     heroLede:
-      'Ask Claude, Codex or Gemini to do something on the web. Druzhe does it in your logged-in Chrome, on the subscription you already pay for, and holds every payment, post or form until you approve it.',
+      'Druzhe is an AI browser agent for the Chrome you already use. Ask Claude, Codex or Gemini to do something on the web. Druzhe does it in your logged-in Chrome, on the subscription you already pay for, and holds every payment, post or form until you approve it.',
     installLabel: 'Install method',
     installTabs: [
       { label: 'Homebrew', note: 'macOS. The installer opens the Druzhe dashboard.' },

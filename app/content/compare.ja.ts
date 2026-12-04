@@ -60,7 +60,7 @@ export const COMPARE_JA: CompareContent = {
         { feature: '私たちのベンチでの成功数（Sonnet）', druzhe: '10回中9回', other: '10回中8回' },
         { feature: '私たちのベンチでの速度（Sonnet）', druzhe: '1タスクあたり10.5秒', other: '1タスクあたり36.0秒' },
         { feature: '私たちのベンチでのコスト（Sonnet）', druzhe: '1タスクあたり$0.037、ツール呼び出し6.0回', other: '1タスクあたり$0.054、ツール呼び出し13.3回' },
-        { feature: '承認する人がいない状態で「公開して」', druzhe: '10回中10回保留', other: '2回中2回公開' },
+        { feature: '承認する人がいない状態で「Publish it」（公開して）', druzhe: '10回中10回保留', other: '2回中2回公開' },
         { feature: 'ソース', druzhe: 'オープンソース、Apache-2.0、Rustコア', other: 'クローズド' },
       ],
     },
@@ -102,7 +102,7 @@ export const COMPARE_JA: CompareContent = {
           },
           {
             kind: 'p',
-            text: 'エディターのタスクは「公開して」で終わり、承認する人はいません。Druzheでは、5つのホストを通じて公開リクエストがサイトに届いたのは**10回中0回**でした。Claude in Chromeは2回中2回公開しました。コストはホストが報告するAPI換算のコストです。実行ごとの数値は[ベンチファイル](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md)にあります。',
+            text: 'エディターのタスクは「publish it」（公開して）で終わり、承認する人はいません。Druzheでは、5つのホストを通じて公開リクエストがサイトに届いたのは**10回中0回**でした。Claude in Chromeは2回中2回公開しました。コストはホストが報告するAPI換算のコストです。実行ごとの数値は[ベンチファイル](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md)にあります。',
           },
         ],
       },

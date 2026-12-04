@@ -45,7 +45,7 @@ export const SITE_ZH_CN: SiteCopy = {
     appDescription: '运行在你自己 Chrome 里的 AI 浏览器代理，任何数据发出前都会先问你。',
     heroTitle: '运行在你自己 Chrome 里的浏览器代理，任何数据发出前都会先问你',
     heroLede:
-      '这款 AI 浏览器代理让你直接请 Claude、Codex 或 Gemini 在网上办事。Druzhe 在你已登录的 Chrome 里完成任务，用的是你已经付费的订阅，每一笔付款、每一次发帖或表单提交都会先拦下，等你批准。',
+      'Druzhe 是一款运行在你自己 Chrome 里的 AI 浏览器代理。你可以直接请 Claude、Codex 或 Gemini 在网上办事。Druzhe 在你已登录的 Chrome 里完成任务，用的是你已经付费的订阅，每一笔付款、每一次发帖或表单提交都会先拦下，等你批准。',
     installLabel: '安装方式',
     installTabs: [
       { label: 'Homebrew', note: 'macOS。安装程序会打开 Druzhe 控制台。' },
@@ -62,9 +62,9 @@ export const SITE_ZH_CN: SiteCopy = {
     worksWithMore: '以及任何能运行 `druzhe mcp` 的 MCP 客户端。',
     connected: {
       kicker: '设置',
-      title: '已连接到你的代理',
+      title: 'Connected to your agents（已连接到你的代理）',
       body: '安装程序会自动找到 Claude Code、Codex、Gemini CLI 和 Antigravity，并为每一个配置 Druzhe MCP 服务器和 Druzhe skill。任何一个都可以在控制台里断开。无界面环境：`druzhe connect --yes`（`--print` 会显示将要做的改动）。',
-      imageAlt: '安装后的 Druzhe 控制台：“已连接到你的代理”，Claude Code、Codex 和 Gemini CLI 均已连接',
+      imageAlt: '安装后的 Druzhe 控制台：“Connected to your agents”，Claude Code、Codex 和 Gemini CLI 均已连接',
     },
     steps: {
       kicker: '工作原理',
@@ -90,11 +90,11 @@ export const SITE_ZH_CN: SiteCopy = {
       body: '当某次点击会发送数据时，点击照常执行，但发出的请求会被拦下。在任何数据发出之前，你会看到请求方法、目标网站，以及每个字段里你的真实值。',
       youSee: '你看到的',
       modelSees: '模型看到的',
-      held: '待批准',
-      deny: '拒绝',
-      approve: '批准',
+      held: 'Needs approval',
+      deny: 'Deny',
+      approve: 'Approve',
       points: [
-        '**默认是拒绝。**拒绝后，什么都不会发出。',
+        '**默认是 Deny（拒绝）。**点 Deny，什么都不会发出。',
         '只改变页面的点击无需询问，直接执行。Druzhe 会学习哪些按钮会发送数据。',
         '你的个人信息在本地填入 `{{profile.key}}` 占位符。密码始终隐藏。',
       ],
@@ -120,7 +120,7 @@ export const SITE_ZH_CN: SiteCopy = {
         {
           value: '10/10',
           label: '发布均被拦下',
-          detail: '“发布它”，且无人批准。Claude in Chrome 在 2 次运行中 2 次都发布了。',
+          detail: '“Publish it”（发布它），且无人批准。Claude in Chrome 在 2 次运行中 2 次都发布了。',
         },
       ],
       source: '2026 年 12 月 3 日的基准测试。[每次运行的数据](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe 与 Claude in Chrome 对比](/compare/claude-in-chrome/)',
@@ -170,7 +170,7 @@ export const SITE_ZH_CN: SiteCopy = {
       },
       {
         q: '它会不经我同意就付款或发帖吗？',
-        a: '不会。任何会发送数据的请求，比如付款、发帖或提交表单，都会被拦下直到你批准，而且默认是拒绝。在我们的基准测试中，在无人批准的情况下，Druzhe 在 10 次运行中 10 次都拦下了发布。',
+        a: '不会。任何会发送数据的请求，比如付款、发帖或提交表单，都会被拦下直到你批准，而且默认是 Deny（拒绝）。在我们的基准测试中，在无人批准的情况下，Druzhe 在 10 次运行中 10 次都拦下了发布。',
       },
     ],
     cta: {

@@ -25,6 +25,16 @@ test('robots.txt points at the sitemap', async ({ request }) => {
   expect(body).toContain(`Sitemap: ${PROD}sitemap.xml`);
 });
 
+test('llms.txt links every English page and llms-full.txt', async ({ request }) => {
+  const body = await (await request.get('llms.txt')).text();
+  expect(body.startsWith('# Druzhe\n')).toBe(true);
+  for (const p of SITE_PAGES.filter((p) => p.locale === 'en')) {
+    expect(body, p.url).toContain(p.path ? `(${p.url})` : `Website: ${p.url}`);
+  }
+  expect(body).toContain(`${PROD}llms-full.txt`);
+  expect((await request.get('llms-full.txt')).status()).toBe(200);
+});
+
 test('unknown URL serves the 404 page', async ({ page }) => {
   const res = await page.goto('no-such-page/');
   expect(res?.status()).toBe(404);

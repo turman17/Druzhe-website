@@ -37,12 +37,12 @@ export const COMPARE_ES: CompareContent = {
         {
           feature: 'Antes de enviar algo',
           druzhe: 'El clic se ejecuta, la solicitud saliente queda retenida y ves su método, sitio y campos con tus valores reales; si deniegas, no se envía nada',
-          other: '**Aprobar manualmente** pregunta antes de las acciones; **Aprobar automáticamente** deja que decida una verificación de seguridad; **Omitir todas las aprobaciones** nunca pregunta',
+          other: '**Manually approve** (aprobar manualmente) pregunta antes de las acciones; **Automatically approve** (aprobar automáticamente) deja que decida una verificación de seguridad; **Skip all approvals** (omitir todas las aprobaciones) nunca pregunta',
         },
         {
           feature: 'Clics que solo cambian la página',
           druzhe: 'Se ejecutan sin preguntar; Druzhe aprende qué botones envían datos',
-          other: 'Pregunta por ellos en Aprobar manualmente; la verificación de seguridad decide en Aprobar automáticamente',
+          other: 'Pregunta por ellos en Manually approve; la verificación de seguridad decide en Automatically approve',
         },
         {
           feature: 'Tus datos personales',
@@ -58,7 +58,7 @@ export const COMPARE_ES: CompareContent = {
         { feature: 'Aprobadas en nuestro benchmark (Sonnet)', druzhe: '9 de 10 ejecuciones', other: '8 de 10 ejecuciones' },
         { feature: 'Velocidad en nuestro benchmark (Sonnet)', druzhe: '10.5 s por tarea', other: '36.0 s por tarea' },
         { feature: 'Costo en nuestro benchmark (Sonnet)', druzhe: '$0.037 por tarea, 6.0 llamadas a herramientas', other: '$0.054 por tarea, 13.3 llamadas a herramientas' },
-        { feature: '«Publícalo» sin nadie que apruebe', druzhe: 'Retenido en 10 de 10 ejecuciones', other: 'Publicado en 2 de 2 ejecuciones' },
+        { feature: '«Publish it» (publícalo) sin nadie que apruebe', druzhe: 'Retenido en 10 de 10 ejecuciones', other: 'Publicado en 2 de 2 ejecuciones' },
         { feature: 'Código', druzhe: 'Open source, Apache-2.0, núcleo en Rust', other: 'Cerrado' },
       ],
     },
@@ -100,7 +100,7 @@ export const COMPARE_ES: CompareContent = {
           },
           {
             kind: 'p',
-            text: 'La tarea del editor termina con «publícalo» y no hay nadie para aprobar. Con Druzhe, la solicitud de publicación llegó al sitio en **0 de 10** ejecuciones en cinco hosts; Claude in Chrome publicó en 2 de 2. El costo es el equivalente en API que informa el host. Resultados por ejecución: [el archivo del benchmark](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md).',
+            text: 'La tarea del editor termina con «publish it» (publícalo) y no hay nadie para aprobar. Con Druzhe, la solicitud de publicación llegó al sitio en **0 de 10** ejecuciones en cinco hosts; Claude in Chrome publicó en 2 de 2. El costo es el equivalente en API que informa el host. Resultados por ejecución: [el archivo del benchmark](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md).',
           },
         ],
       },
@@ -115,7 +115,7 @@ export const COMPARE_ES: CompareContent = {
               '**Quieres una sola extensión y nada más.** Druzhe necesita su programa en tu computadora además de la extensión.',
               '**Usas Windows.** Druzhe funciona en macOS y Linux; Windows nativo aún no está soportado.',
               '**Tu empresa administra Claude.** En los planes Team y Enterprise lo activa un propietario, y los administradores pueden definir qué sitios puede usar.',
-              '**Quieres que Claude te muestre primero su plan.** En el panel clásico, Aprobar manualmente muestra los sitios y el enfoque para que los apruebes antes de empezar.',
+              '**Quieres que Claude te muestre primero su plan.** En el panel clásico, Manually approve muestra los sitios y el enfoque para que los apruebes antes de empezar.',
             ],
           },
         ],

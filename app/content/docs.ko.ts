@@ -49,7 +49,7 @@ export const DOCS_KO: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: '설치가 끝나면 Druzhe 대시보드가 열립니다(언제든 `druzhe`를 실행해 다시 열 수 있습니다). 대시보드는 Claude Code, Codex, Gemini CLI, Antigravity를 찾아 각각에 Druzhe MCP 서버와 Druzhe 스킬을 추가하고, 확장 프로그램용 네이티브 호스트를 설치한 뒤 **Connected to your agents**를 표시합니다. 여기서 원하는 에이전트의 연결을 해제할 수 있습니다.',
+            text: '설치가 끝나면 Druzhe 대시보드가 열립니다(언제든 `druzhe`를 실행해 다시 열 수 있습니다). 대시보드는 Claude Code, Codex, Gemini CLI, Antigravity를 찾아 각각에 Druzhe MCP 서버와 Druzhe 스킬을 추가하고, 확장 프로그램용 네이티브 호스트를 설치한 뒤 **Connected to your agents**(에이전트에 연결됨)를 표시합니다. 여기서 원하는 에이전트의 연결을 해제할 수 있습니다.',
           },
           { kind: 'p', text: '스크립트나 서버처럼 대시보드 없이 연결하려면:' },
           {
@@ -121,7 +121,7 @@ export const DOCS_KO: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: '에이전트 앱을 다시 시작한 뒤 읽기 전용의 작은 작업을 요청해 보세요. 예: “news.ycombinator.com의 톱 기사가 뭐야?” Druzhe가 “Druzhe” 탭 그룹에 자체 탭을 열고, 작은 청록색 도크가 진행 상황과 함께 Stop 버튼을 보여 줍니다.',
+            text: '에이전트 앱을 다시 시작한 뒤 읽기 전용의 작은 작업을 요청해 보세요. 예: “news.ycombinator.com의 톱 기사가 뭐야?” Druzhe가 “Druzhe” 탭 그룹에 자체 탭을 열고, 작은 청록색 도크가 진행 상황과 함께 Stop(중지) 버튼을 보여 줍니다.',
           },
           { kind: 'code', lang: 'sh', code: 'druzhe status' },
           {
@@ -230,7 +230,7 @@ export const DOCS_KO: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzhe가 클릭하거나 키를 누르면, 그 동작으로 페이지가 내보내는 요청을 보류합니다. 읽기 요청(GET, HEAD, OPTIONS)은 바로 진행됩니다. 데이터를 전송하는 첫 요청(POST, 양식 제출, 게시)은 대기하며, 전송 전에 **메서드, 사이트, 실제 값이 들어간 모든 필드**를 확인할 수 있습니다. 비밀번호와 토큰으로 보이는 필드는 숨겨집니다. **기본값은 거부입니다**. 거부하거나 응답이 없으면 아무것도 전송되지 않습니다(“클릭은 실행됐지만 아무것도 전송되지 않음”).',
+            text: 'Druzhe가 클릭하거나 키를 누르면, 그 동작으로 페이지가 내보내는 요청을 보류합니다. 읽기 요청(GET, HEAD, OPTIONS)은 바로 진행됩니다. 데이터를 전송하는 첫 요청(POST, 양식 제출, 게시)은 대기하며, 전송 전에 **메서드, 사이트, 실제 값이 들어간 모든 필드**를 확인할 수 있습니다. 비밀번호와 토큰으로 보이는 필드는 숨겨집니다. **기본값은 Deny(거부)입니다**. 거부하거나 응답이 없으면 아무것도 전송되지 않습니다(“클릭은 실행됐지만 아무것도 전송되지 않음”).',
           },
           {
             kind: 'p',
@@ -252,7 +252,7 @@ export const DOCS_KO: DocsContent = {
           },
           {
             kind: 'p',
-            text: '**Always allow on this site**(이 사이트에서 항상 허용)나 **Always ask**(항상 묻기)를 선택할 수도 있습니다. Druzhe가 기억하는 내용은 설정에서 확인할 수 있습니다.',
+            text: '**Always allow on this site**(이 사이트에서 항상 허용)나 **Always ask**(항상 묻기)를 선택할 수도 있습니다. Druzhe가 기억하는 내용은 Settings(설정)에서 확인할 수 있습니다.',
           },
         ],
       },
@@ -300,7 +300,7 @@ export const DOCS_KO: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzhe는 “Druzhe” 탭 그룹에 자체 탭을 열고, 자신이 연 탭만 닫습니다. 내 탭은 팝업에서 직접 연결하거나 **Any tab**을 켰을 때만 사용합니다. 이 제한은 확장 프로그램이 강제하므로 모델이 바꿀 수 없습니다. 직접 넘겨받을 수도 있습니다. Druzhe가 기다리는 동안 사이드 패널에서 페이지를 직접 조작하고, 끝나면 다시 넘겨주세요.',
+            text: 'Druzhe는 “Druzhe” 탭 그룹에 자체 탭을 열고, 자신이 연 탭만 닫습니다. 내 탭은 팝업에서 직접 연결하거나 **Any tab**(모든 탭)을 켰을 때만 사용합니다. 이 제한은 확장 프로그램이 강제하므로 모델이 바꿀 수 없습니다. 직접 넘겨받을 수도 있습니다. Druzhe가 기다리는 동안 사이드 패널에서 페이지를 직접 조작하고, 끝나면 다시 넘겨주세요.',
           },
         ],
       },
@@ -310,7 +310,7 @@ export const DOCS_KO: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzhe는 CAPTCHA를 절대 풀지 않습니다. CAPTCHA가 나타나면 탭을 앞으로 가져오고 Chrome 알림(“Druzhe needs you: solve the check on <site>”), 호박색 아이콘과 팝업의 **Go to tab**, 대시보드 배너로 알려 줍니다. 직접 풀면 Druzhe가 이를 감지해 알아서 이어서 진행하며, 최대 5분까지 기다립니다.',
+            text: 'Druzhe는 CAPTCHA를 절대 풀지 않습니다. CAPTCHA가 나타나면 탭을 앞으로 가져오고 Chrome 알림(“Druzhe needs you: solve the check on <site>”), 호박색 아이콘과 팝업의 **Go to tab**(탭으로 이동), 대시보드 배너로 알려 줍니다. 직접 풀면 Druzhe가 이를 감지해 알아서 이어서 진행하며, 최대 5분까지 기다립니다.',
           },
         ],
       },

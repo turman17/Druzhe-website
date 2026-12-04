@@ -16,7 +16,7 @@ npx tsc --noEmit         # a key missing from any locale fails here
 npm run build && npm test
 ```
 
-Playwright serves `out/` like GitHub Pages (`scripts/serve-out.mjs`, port 3005; `npm start` runs it by hand). To test `next dev` instead: `BASE_URL=http://localhost:3000/Druzhe-website/ npm test`.
+Playwright serves `out/` like GitHub Pages (`scripts/serve-out.mjs`, port 3005 or `PORT`; `npm start` runs it by hand). To test `next dev` instead: `BASE_URL=http://localhost:3000/Druzhe-website/ npm test`.
 
 - `tests/seo.spec.ts`: for every sitemap URL, status, one `h1`, `html lang`, title ≤ 60 and description ≤ 155 chars, canonical, hreflang (9 locales + x-default), OG/Twitter image served, JSON-LD parses with the expected types, internal links and images return 200, no horizontal scroll at 360 px. Also the sitemap, robots.txt and 404.
 - `tests/ui.spec.ts`: theme toggle and persistence, mobile menu, language switcher.

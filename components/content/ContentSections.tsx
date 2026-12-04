@@ -31,7 +31,8 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
       const { copy, copied } = getSiteCopy(locale).common;
       return (
         <div className={styles.codeBlock}>
-          <pre className="code" data-lang={block.lang}>
+          {/* tabIndex: wide code scrolls sideways on phones, so keyboard users must be able to reach it */}
+          <pre className="code" data-lang={block.lang} tabIndex={0}>
             <code>{block.code}</code>
           </pre>
           <CopyButton text={block.code} copy={copy} copied={copied} />
@@ -40,7 +41,7 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
     }
     case 'table':
       return (
-        <div className="table-wrap">
+        <div className="table-wrap" tabIndex={0}>
           <table>
             <caption>{block.caption}</caption>
             <thead>

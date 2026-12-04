@@ -35,7 +35,7 @@ export default function ComparePage({ locale, slug }: { locale: Locale; slug: Co
         <p className="meta">
           {c.comparedOn} <time dateTime={c.dateModified}>{formatDate(c.dateModified, locale)}</time>
         </p>
-        <div className="table-wrap">
+        <div className="table-wrap" tabIndex={0}>
           <table>
             <caption>{c.table.caption}</caption>
             <thead>

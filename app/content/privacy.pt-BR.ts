@@ -16,9 +16,9 @@ export const PRIVACY_PT_BR: PrivacyPage = {
         {
           kind: 'list',
           items: [
-            '**Conteúdo das abas que o Druzhe pode usar** (abas que ele abriu, abas que você anexou, ou todas as abas se você ativar "Qualquer aba"): a árvore de acessibilidade, o texto, as capturas de tela e as requisições de rede de que o agente precisa para fazer a sua tarefa, por meio da API de depuração do Chrome.',
-            '**Requisições retidas para a sua aprovação**: o método, o endereço e os campos legíveis do formulário de uma requisição que uma ação enviaria, mostrados a você antes do envio. Os valores do seu perfil ficam mascarados, e campos que parecem senhas ou tokens ficam ocultos.',
-            '**Configurações**: a opção "Qualquer aba" (`chrome.storage.local`) e quais abas você anexou (`chrome.storage.session`, apagado quando o Chrome é fechado).',
+            '**Page content of tabs Druzhe may use** (conteúdo das abas que o Druzhe pode usar: abas que ele abriu, abas que você anexou, ou todas as abas se você ativar "Any tab"): a árvore de acessibilidade, o texto, as capturas de tela e as requisições de rede de que o agente precisa para fazer a sua tarefa, por meio da API de depuração do Chrome.',
+            '**Requests held for your approval** (requisições retidas para a sua aprovação): o método, o endereço e os campos legíveis do formulário de uma requisição que uma ação enviaria, mostrados a você antes do envio. Os valores do seu perfil ficam mascarados, e campos que parecem senhas ou tokens ficam ocultos.',
+            '**Settings** (configurações): a opção "Any tab" (`chrome.storage.local`) e quais abas você anexou (`chrome.storage.session`, apagado quando o Chrome é fechado).',
           ],
         },
       ],

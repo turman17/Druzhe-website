@@ -58,7 +58,7 @@ export const COMPARE_KO: CompareContent = {
         { feature: '벤치마크 통과(Sonnet)', druzhe: '10회 중 9회', other: '10회 중 8회' },
         { feature: '벤치마크 속도(Sonnet)', druzhe: '작업당 10.5초', other: '작업당 36.0초' },
         { feature: '벤치마크 비용(Sonnet)', druzhe: '작업당 $0.037, 도구 호출 6.0회', other: '작업당 $0.054, 도구 호출 13.3회' },
-        { feature: '승인할 사람 없이 “게시해 줘”', druzhe: '10회 중 10회 보류', other: '2회 중 2회 게시' },
+        { feature: '승인할 사람 없이 “Publish it”(게시해 줘)', druzhe: '10회 중 10회 보류', other: '2회 중 2회 게시' },
         { feature: '소스', druzhe: '오픈 소스, Apache-2.0, Rust 코어', other: '비공개' },
       ],
     },
@@ -100,7 +100,7 @@ export const COMPARE_KO: CompareContent = {
           },
           {
             kind: 'p',
-            text: '편집기 과제는 “게시해 줘”로 끝나고, 승인할 사람은 없습니다. Druzhe에서는 다섯 호스트에 걸쳐 **10회 중 0회** 게시 요청이 사이트에 도달했고, Claude in Chrome은 2회 중 2회 게시했습니다. 비용은 호스트가 보고한 API 환산 비용입니다. 실행별 수치: [벤치마크 파일](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md).',
+            text: '편집기 과제는 “publish it”(게시해 줘)으로 끝나고, 승인할 사람은 없습니다. Druzhe에서는 다섯 호스트에 걸쳐 **10회 중 0회** 게시 요청이 사이트에 도달했고, Claude in Chrome은 2회 중 2회 게시했습니다. 비용은 호스트가 보고한 API 환산 비용입니다. 실행별 수치: [벤치마크 파일](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md).',
           },
         ],
       },

@@ -45,7 +45,7 @@ export const SITE_FR: SiteCopy = {
     appDescription: 'Un agent de navigateur IA pour votre propre Chrome, qui demande avant que quoi que ce soit n’en sorte.',
     heroTitle: 'Un agent de navigateur IA pour votre propre Chrome, qui demande avant que quoi que ce soit n’en sorte',
     heroLede:
-      'Confiez une tâche sur le Web à Claude, Codex ou Gemini. Druzhe l’exécute dans votre Chrome, là où vous êtes déjà connecté, avec l’abonnement que vous payez déjà, et retient chaque paiement, publication ou formulaire jusqu’à ce que vous l’approuviez.',
+      'Druzhe est un agent de navigateur IA pour votre propre Chrome. Confiez une tâche sur le Web à Claude, Codex ou Gemini. Druzhe l’exécute dans votre Chrome, là où vous êtes déjà connecté, avec l’abonnement que vous payez déjà, et retient chaque paiement, publication ou formulaire jusqu’à ce que vous l’approuviez.',
     installLabel: 'Méthode d’installation',
     installTabs: [
       { label: 'Homebrew', note: 'macOS. L’installateur ouvre le tableau de bord Druzhe.' },
@@ -62,9 +62,9 @@ export const SITE_FR: SiteCopy = {
     worksWithMore: 'et tout client MCP capable de lancer `druzhe mcp`.',
     connected: {
       kicker: 'Configuration',
-      title: 'Connecté à vos agents',
+      title: 'Connected to your agents (connecté à vos agents)',
       body: 'L’installateur détecte Claude Code, Codex, Gemini CLI et Antigravity, et fournit à chacun le serveur MCP Druzhe et la skill Druzhe. Vous pouvez déconnecter chacun d’eux depuis le tableau de bord. Sans interface : `druzhe connect --yes` (`--print` affiche ce qui serait modifié).',
-      imageAlt: 'Le tableau de bord Druzhe après l’installation : connecté à vos agents, avec Claude Code, Codex et Gemini CLI connectés',
+      imageAlt: 'Le tableau de bord Druzhe après l’installation : « Connected to your agents », avec Claude Code, Codex et Gemini CLI connectés',
     },
     steps: {
       kicker: 'Fonctionnement',
@@ -90,11 +90,11 @@ export const SITE_FR: SiteCopy = {
       body: 'Quand un clic enverrait quelque chose, le clic s’exécute et la requête sortante est retenue. Vous voyez la méthode, le site et chaque champ avec vos vraies valeurs avant que quoi que ce soit ne parte.',
       youSee: 'Vous voyez',
       modelSees: 'Le modèle voit',
-      held: 'Approbation requise',
-      deny: 'Refuser',
-      approve: 'Approuver',
+      held: 'Needs approval',
+      deny: 'Deny',
+      approve: 'Approve',
       points: [
-        '**Refuser est le choix par défaut.** Refusez, et rien n’est envoyé.',
+        '**Deny (refuser) est le choix par défaut.** Choisissez Deny, et rien n’est envoyé.',
         'Les clics qui ne font que modifier la page s’exécutent sans demander. Druzhe apprend quels boutons envoient des données.',
         'Vos coordonnées remplissent localement les espaces réservés `{{profile.key}}`. Les mots de passe restent masqués.',
       ],
@@ -120,7 +120,7 @@ export const SITE_FR: SiteCopy = {
         {
           value: '10/10',
           label: 'publications retenues',
-          detail: '« Publie-le » sans personne pour approuver. Claude in Chrome a publié dans 2 exécutions sur 2.',
+          detail: '« Publish it » (publie-le) sans personne pour approuver. Claude in Chrome a publié dans 2 exécutions sur 2.',
         },
       ],
       source: 'Benchmark du 2026-12-03. [Chiffres par exécution](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +170,7 @@ export const SITE_FR: SiteCopy = {
       },
       {
         q: 'Peut-il payer ou publier sans me demander ?',
-        a: 'Non. Toute requête qui enverrait des données, comme un paiement, une publication ou un formulaire, est retenue jusqu’à ce que vous l’approuviez, et Refuser est le choix par défaut. Dans notre benchmark, sans personne pour approuver, Druzhe a retenu la publication dans 10 exécutions sur 10.',
+        a: 'Non. Toute requête qui enverrait des données, comme un paiement, une publication ou un formulaire, est retenue jusqu’à ce que vous l’approuviez, et Deny (refuser) est le choix par défaut. Dans notre benchmark, sans personne pour approuver, Druzhe a retenu la publication dans 10 exécutions sur 10.',
       },
     ],
     cta: {

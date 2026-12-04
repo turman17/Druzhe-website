@@ -17,9 +17,9 @@ export const PRIVACY_FR: PrivacyPage = {
         {
           kind: 'list',
           items: [
-            '**Le contenu des onglets que Druzhe peut utiliser** (les onglets qu’il a ouverts, ceux que vous avez rattachés, ou tous les onglets si vous activez « Any tab ») : l’arbre d’accessibilité, le texte, les captures d’écran et les requêtes réseau dont l’agent a besoin pour votre tâche, via l’API debugger de Chrome.',
-            '**Les requêtes retenues pour votre approbation** : la méthode, l’adresse et les champs de formulaire lisibles d’une requête qu’une action enverrait, affichés avant son envoi. Les valeurs de votre profil sont masquées, et les champs qui ressemblent à des mots de passe ou à des jetons sont cachés.',
-            '**Les réglages** : l’interrupteur « Any tab » (`chrome.storage.local`) et les onglets que vous avez rattachés (`chrome.storage.session`, effacé à la fermeture de Chrome).',
+            '**Page content of tabs Druzhe may use** (le contenu des onglets que Druzhe peut utiliser : les onglets qu’il a ouverts, ceux que vous avez rattachés, ou tous les onglets si vous activez « Any tab ») : l’arbre d’accessibilité, le texte, les captures d’écran et les requêtes réseau dont l’agent a besoin pour votre tâche, via l’API debugger de Chrome.',
+            '**Requests held for your approval** (les requêtes retenues pour votre approbation) : la méthode, l’adresse et les champs de formulaire lisibles d’une requête qu’une action enverrait, affichés avant son envoi. Les valeurs de votre profil sont masquées, et les champs qui ressemblent à des mots de passe ou à des jetons sont cachés.',
+            '**Settings** (les réglages) : l’interrupteur « Any tab » (`chrome.storage.local`) et les onglets que vous avez rattachés (`chrome.storage.session`, effacé à la fermeture de Chrome).',
           ],
         },
       ],

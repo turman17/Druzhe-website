@@ -6,6 +6,13 @@ export const RELEASES_URL = `${REPO_URL}/releases/latest`;
 export const AUTHOR_URL = 'https://github.com/turman17';
 export const SITE_UPDATED = '2026-12-04';
 
+/** In the order of `installTabs` in the home copy: brew, curl, npx. Commands are never translated. */
+export const INSTALL_COMMANDS = [
+  'brew install turman17/tap/druzhe',
+  'curl -fsSL https://raw.githubusercontent.com/turman17/druzhe/main/install.sh | sh',
+  'npx -y druzhe',
+];
+
 /** Brand colours from the app's design/tokens.css (teal 600 light, teal 900 dark). */
 export const THEME_COLOR_LIGHT = '#0F766E';
 export const THEME_COLOR_DARK = '#0B2F2C';

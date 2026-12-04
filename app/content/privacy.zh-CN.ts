@@ -17,9 +17,9 @@ export const PRIVACY_ZH_CN: PrivacyPage = {
         {
           kind: 'list',
           items: [
-            '**Druzhe 可以使用的标签页的页面内容**（它打开的标签页、你附加的标签页，或在你开启“任意标签页”后的所有标签页）：代理完成任务所需的无障碍树、文本、截图和网络请求，通过 Chrome 的 debugger API 获取。',
-            '**等待你批准的请求**：某个操作将要发送的请求的方法、地址和可读的表单字段，在发送前展示给你。来自你个人资料的值会被遮盖，类似密码或令牌的字段会被隐藏。',
-            '**设置**：“任意标签页”开关（`chrome.storage.local`），以及你附加了哪些标签页（`chrome.storage.session`，Chrome 关闭时清除）。',
+            '**Page content of tabs Druzhe may use**（Druzhe 可以使用的标签页的页面内容：它打开的标签页、你附加的标签页，或在你开启“Any tab”后的所有标签页）：代理完成任务所需的无障碍树、文本、截图和网络请求，通过 Chrome 的 debugger API 获取。',
+            '**Requests held for your approval**（等待你批准的请求）：某个操作将要发送的请求的方法、地址和可读的表单字段，在发送前展示给你。来自你个人资料的值会被遮盖，类似密码或令牌的字段会被隐藏。',
+            '**Settings**（设置）：“Any tab”开关（`chrome.storage.local`），以及你附加了哪些标签页（`chrome.storage.session`，Chrome 关闭时清除）。',
           ],
         },
       ],

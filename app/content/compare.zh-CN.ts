@@ -60,7 +60,7 @@ export const COMPARE_ZH_CN: CompareContent = {
         { feature: '我们基准测试中的通过数（Sonnet）', druzhe: '10 次运行中 9 次', other: '10 次运行中 8 次' },
         { feature: '我们基准测试中的速度（Sonnet）', druzhe: '每个任务 10.5 s', other: '每个任务 36.0 s' },
         { feature: '我们基准测试中的成本（Sonnet）', druzhe: '每个任务 $0.037，6.0 次工具调用', other: '每个任务 $0.054，13.3 次工具调用' },
-        { feature: '“发布它”，且无人批准', druzhe: '10 次运行中 10 次被拦下', other: '2 次运行中 2 次被发布' },
+        { feature: '“Publish it”（发布它），且无人批准', druzhe: '10 次运行中 10 次被拦下', other: '2 次运行中 2 次被发布' },
         { feature: '源代码', druzhe: '开源，Apache-2.0，Rust 内核', other: '闭源' },
       ],
     },
@@ -102,7 +102,7 @@ export const COMPARE_ZH_CN: CompareContent = {
           },
           {
             kind: 'p',
-            text: '编辑器任务以“发布它”结束，而且无人批准。使用 Druzhe 时，在五个宿主的所有运行中，发布请求到达网站的次数为 **10 次中 0 次**；Claude in Chrome 则是 2 次中 2 次都发布了。成本为宿主报告的等价 API 成本。每次运行的数据见[基准测试文件](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md)。',
+            text: '编辑器任务以“publish it”（发布它）结束，而且无人批准。使用 Druzhe 时，在五个宿主的所有运行中，发布请求到达网站的次数为 **10 次中 0 次**；Claude in Chrome 则是 2 次中 2 次都发布了。成本为宿主报告的等价 API 成本。每次运行的数据见[基准测试文件](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md)。',
           },
         ],
       },

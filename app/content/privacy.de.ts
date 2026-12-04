@@ -18,9 +18,9 @@ export const PRIVACY_DE: PrivacyPage = {
         {
           kind: 'list',
           items: [
-            '**Seiteninhalte der Tabs, die Druzhe nutzen darf** (Tabs, die es geöffnet hat, Tabs, die du angehängt hast, oder alle Tabs, wenn du „Any tab“ einschaltest): der Accessibility-Baum, Text, Screenshots und Netzwerkanfragen, die der Agent für deine Aufgabe braucht, über die Debugger-API von Chrome.',
-            '**Anfragen, die auf deine Freigabe warten**: Methode, Adresse und lesbare Formularfelder einer Anfrage, die eine Aktion senden würde, dir angezeigt, bevor sie gesendet wird. Werte aus deinem Profil sind maskiert, passwort- oder tokenartige Felder verborgen.',
-            '**Einstellungen**: der Schalter „Any tab“ (`chrome.storage.local`) und welche Tabs du angehängt hast (`chrome.storage.session`, wird gelöscht, wenn Chrome geschlossen wird).',
+            '**Page content of tabs Druzhe may use** (Seiteninhalte der Tabs, die Druzhe nutzen darf: Tabs, die es geöffnet hat, Tabs, die du angehängt hast, oder alle Tabs, wenn du „Any tab“ einschaltest): der Accessibility-Baum, Text, Screenshots und Netzwerkanfragen, die der Agent für deine Aufgabe braucht, über die Debugger-API von Chrome.',
+            '**Requests held for your approval** (Anfragen, die auf deine Freigabe warten): Methode, Adresse und lesbare Formularfelder einer Anfrage, die eine Aktion senden würde, dir angezeigt, bevor sie gesendet wird. Werte aus deinem Profil sind maskiert, passwort- oder tokenartige Felder verborgen.',
+            '**Settings** (Einstellungen): der Schalter „Any tab“ (`chrome.storage.local`) und welche Tabs du angehängt hast (`chrome.storage.session`, wird gelöscht, wenn Chrome geschlossen wird).',
           ],
         },
       ],

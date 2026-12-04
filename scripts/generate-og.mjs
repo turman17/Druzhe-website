@@ -32,6 +32,8 @@ const card = (locale, { title, kicker }) => `<!doctype html><html lang="${locale
 body{width:1200px;height:630px;overflow:hidden;position:relative;color:#e6f0ee;
   background:radial-gradient(900px 500px at 85% 110%,rgba(45,212,191,.22),transparent 60%),#0b1514;
   font-family:system-ui,-apple-system,'PingFang SC','Hiragino Sans','Apple SD Gothic Neo',sans-serif}
+:lang(ja) body{font-family:system-ui,-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif}
+:lang(ko) body{font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif}
 .wrap{position:absolute;inset:72px 80px;display:flex;flex-direction:column}
 .brand{display:flex;align-items:center;gap:16px;font-weight:750;font-size:34px;letter-spacing:-.5px}
 .brand svg{width:56px;height:56px}

@@ -16,9 +16,9 @@ export const PRIVACY_KO: PrivacyPage = {
         {
           kind: 'list',
           items: [
-            '**Druzhe가 사용할 수 있는 탭의 페이지 내용**(Druzhe가 연 탭, 내가 연결한 탭, 또는 “Any tab”을 켠 경우 모든 탭): 에이전트가 작업을 수행하는 데 필요한 접근성 트리, 텍스트, 스크린샷, 네트워크 요청을 Chrome의 debugger API를 통해 다룹니다.',
-            '**승인을 위해 보류된 요청**: 동작이 전송하려는 요청의 메서드, 주소, 읽을 수 있는 양식 필드를 전송 전에 보여 줍니다. 프로필 값은 마스킹되고, 비밀번호나 토큰으로 보이는 필드는 숨겨집니다.',
-            '**설정**: “Any tab” 스위치(`chrome.storage.local`)와 내가 연결한 탭 목록(`chrome.storage.session`, Chrome을 닫으면 삭제됨).',
+            '**Page content of tabs Druzhe may use**(Druzhe가 사용할 수 있는 탭의 페이지 내용: Druzhe가 연 탭, 내가 연결한 탭, 또는 “Any tab”을 켠 경우 모든 탭): 에이전트가 작업을 수행하는 데 필요한 접근성 트리, 텍스트, 스크린샷, 네트워크 요청을 Chrome의 debugger API를 통해 다룹니다.',
+            '**Requests held for your approval**(승인을 위해 보류된 요청): 동작이 전송하려는 요청의 메서드, 주소, 읽을 수 있는 양식 필드를 전송 전에 보여 줍니다. 프로필 값은 마스킹되고, 비밀번호나 토큰으로 보이는 필드는 숨겨집니다.',
+            '**Settings**(설정): “Any tab” 스위치(`chrome.storage.local`)와 내가 연결한 탭 목록(`chrome.storage.session`, Chrome을 닫으면 삭제됨).',
           ],
         },
       ],

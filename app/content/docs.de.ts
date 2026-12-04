@@ -124,7 +124,7 @@ export const DOCS_DE: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Starte deine Agent-App neu und gib ihr eine kleine Aufgabe, die nur liest, zum Beispiel „Was ist die Top-Story auf news.ycombinator.com?“. Druzhe öffnet eigene Tabs in einer Tab-Gruppe „Druzhe“, und ein kleines türkises Dock zeigt, was es gerade tut, mit einem Stop-Button.',
+            text: 'Starte deine Agent-App neu und gib ihr eine kleine Aufgabe, die nur liest, zum Beispiel „Was ist die Top-Story auf news.ycombinator.com?“. Druzhe öffnet eigene Tabs in einer Tab-Gruppe „Druzhe“, und ein kleines türkises Dock zeigt, was es gerade tut, mit einem Stop-Button (anhalten).',
           },
           { kind: 'code', lang: 'sh', code: 'druzhe status' },
           {
@@ -233,7 +233,7 @@ export const DOCS_DE: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Wenn Druzhe klickt oder eine Taste drückt, hält es die ausgehenden Anfragen der Seite für diese Aktion zurück. Lesende Anfragen (GET, HEAD, OPTIONS) gehen sofort durch. Die erste Anfrage, die Daten senden würde (ein POST, ein Formular-Submit, eine Veröffentlichung), wartet, und du siehst **Methode, Website und jedes Feld mit deinen echten Werten**, bevor sie rausgeht. Passwörter und tokenartige Felder bleiben verborgen. **Ablehnen ist der Standard**: Lehnst du ab oder antwortest nicht, wird nichts gesendet („Der Klick lief, nichts wurde gesendet“).',
+            text: 'Wenn Druzhe klickt oder eine Taste drückt, hält es die ausgehenden Anfragen der Seite für diese Aktion zurück. Lesende Anfragen (GET, HEAD, OPTIONS) gehen sofort durch. Die erste Anfrage, die Daten senden würde (ein POST, ein Formular-Submit, eine Veröffentlichung), wartet, und du siehst **Methode, Website und jedes Feld mit deinen echten Werten**, bevor sie rausgeht. Passwörter und tokenartige Felder bleiben verborgen. **Deny (Ablehnen) ist der Standard**: Lehnst du ab oder antwortest nicht, wird nichts gesendet („Der Klick lief, nichts wurde gesendet“).',
           },
           {
             kind: 'p',
@@ -255,7 +255,7 @@ export const DOCS_DE: DocsContent = {
           },
           {
             kind: 'p',
-            text: 'Du kannst auch **Always allow on this site** oder **Always ask** ankreuzen. In den Einstellungen siehst du, was Druzhe sich merkt.',
+            text: 'Du kannst auch **Always allow on this site** oder **Always ask** ankreuzen. Unter Settings (Einstellungen) siehst du, was Druzhe sich merkt.',
           },
         ],
       },

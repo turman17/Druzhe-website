@@ -49,7 +49,7 @@ export const DOCS_ES: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'El instalador abre el panel de Druzhe (ejecuta `druzhe` cuando quieras para volver a abrirlo). Encuentra Claude Code, Codex, Gemini CLI y Antigravity, le da a cada uno el servidor MCP y la skill de Druzhe, instala el host nativo para la extensión y muestra **Conectado a tus agentes**. Desde ahí puedes desconectar cualquiera.',
+            text: 'El instalador abre el panel de Druzhe (ejecuta `druzhe` cuando quieras para volver a abrirlo). Encuentra Claude Code, Codex, Gemini CLI y Antigravity, le da a cada uno el servidor MCP y la skill de Druzhe, instala el host nativo para la extensión y muestra **Connected to your agents** (conectado a tus agentes). Desde ahí puedes desconectar cualquiera.',
           },
           { kind: 'p', text: 'Sin el panel, para scripts y servidores:' },
           {
@@ -121,7 +121,7 @@ export const DOCS_ES: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Reinicia tu app de agente y pídele una tarea pequeña de solo lectura, por ejemplo «¿cuál es la noticia principal en news.ycombinator.com?». Druzhe abre sus propias pestañas en un grupo de pestañas «Druzhe» y un pequeño dock verde azulado muestra lo que está haciendo, con un botón Stop.',
+            text: 'Reinicia tu app de agente y pídele una tarea pequeña de solo lectura, por ejemplo «¿cuál es la noticia principal en news.ycombinator.com?». Druzhe abre sus propias pestañas en un grupo de pestañas «Druzhe» y un pequeño dock verde azulado muestra lo que está haciendo, con un botón Stop (detener).',
           },
           { kind: 'code', lang: 'sh', code: 'druzhe status' },
           {
@@ -230,7 +230,7 @@ export const DOCS_ES: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Cuando Druzhe hace clic o pulsa una tecla, retiene las solicitudes salientes de la página para esa acción. Las lecturas (GET, HEAD, OPTIONS) siguen de inmediato. La primera solicitud que enviaría datos (un POST, el envío de un formulario, una publicación) espera, y ves su **método, sitio y cada campo con tus valores reales** antes de que salga. Las contraseñas y los campos con aspecto de token permanecen ocultos. **Denegar es la opción por defecto**: si deniegas, o no respondes, no se envía nada («el clic se ejecutó, no se envió nada»).',
+            text: 'Cuando Druzhe hace clic o pulsa una tecla, retiene las solicitudes salientes de la página para esa acción. Las lecturas (GET, HEAD, OPTIONS) siguen de inmediato. La primera solicitud que enviaría datos (un POST, el envío de un formulario, una publicación) espera, y ves su **método, sitio y cada campo con tus valores reales** antes de que salga. Las contraseñas y los campos con aspecto de token permanecen ocultos. **Deny (denegar) es la opción por defecto**: si deniegas, o no respondes, no se envía nada («el clic se ejecutó, no se envió nada»).',
           },
           {
             kind: 'p',
@@ -252,7 +252,7 @@ export const DOCS_ES: DocsContent = {
           },
           {
             kind: 'p',
-            text: 'También puedes marcar **Permitir siempre en este sitio** o **Preguntar siempre**. En Configuración ves lo que Druzhe recuerda.',
+            text: 'También puedes marcar **Always allow on this site** (permitir siempre en este sitio) o **Always ask** (preguntar siempre). En Settings (configuración) ves lo que Druzhe recuerda.',
           },
         ],
       },
@@ -300,7 +300,7 @@ export const DOCS_ES: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzhe abre sus propias pestañas en un grupo de pestañas «Druzhe» y solo cierra las pestañas que abrió. Usa una de tus pestañas solo cuando la adjuntas desde el popup, o cuando activas **Cualquier pestaña**. Esto lo aplica la extensión, así que el modelo no puede cambiarlo. También puedes tomar el control: maneja la página tú mismo desde el panel lateral mientras Druzhe espera y luego devuélvesela.',
+            text: 'Druzhe abre sus propias pestañas en un grupo de pestañas «Druzhe» y solo cierra las pestañas que abrió. Usa una de tus pestañas solo cuando la adjuntas desde el popup, o cuando activas **Any tab** (cualquier pestaña). Esto lo aplica la extensión, así que el modelo no puede cambiarlo. También puedes tomar el control: maneja la página tú mismo desde el panel lateral mientras Druzhe espera y luego devuélvesela.',
           },
         ],
       },
@@ -310,7 +310,7 @@ export const DOCS_ES: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzhe nunca resuelve CAPTCHA. Cuando aparece uno, trae la pestaña al frente y te avisa: una notificación de Chrome («Druzhe needs you: solve the check on <site>»), el ícono ámbar y el botón **Ir a la pestaña** del popup, y un banner en el panel. Resuélvelo y Druzhe lo detecta y continúa solo; espera hasta 5 minutos.',
+            text: 'Druzhe nunca resuelve CAPTCHA. Cuando aparece uno, trae la pestaña al frente y te avisa: una notificación de Chrome («Druzhe needs you: solve the check on <site>»), el ícono ámbar y el botón **Go to tab** (ir a la pestaña) del popup, y un banner en el panel. Resuélvelo y Druzhe lo detecta y continúa solo; espera hasta 5 minutos.',
           },
         ],
       },

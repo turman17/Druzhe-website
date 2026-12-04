@@ -12,7 +12,7 @@ import { localeHref, type Locale } from '@/app/i18n/locales';
 import { BASE_PATH, REPO_URL } from '@/app/site';
 import { faqPage, organization, softwareApplication } from '@/app/seo/jsonld';
 
-const POSTER = `${BASE_PATH}/assets/demo-poster-1280.webp`;
+const POSTER = `${BASE_PATH}/assets/demo-poster-1280.avif`;
 const AGENTS = ['Claude Code', 'Codex', 'Gemini CLI', 'Antigravity', 'Cursor', 'VS Code'];
 
 /** Druzhe vs Claude in Chrome (both Sonnet) from docs/bench/2026-12-03-v2-matrix.md, for the first three stats. */

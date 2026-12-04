@@ -49,7 +49,7 @@ export const DOCS_PT_BR: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'O instalador abre o painel do Druzhe (rode `druzhe` quando quiser para abri-lo de novo). Ele encontra o Claude Code, o Codex, o Gemini CLI e o Antigravity, entrega a cada um o servidor MCP do Druzhe e a skill do Druzhe, instala o native host da extensão e mostra **Conectado aos seus agentes**. Ali você pode desconectar qualquer um deles.',
+            text: 'O instalador abre o painel do Druzhe (rode `druzhe` quando quiser para abri-lo de novo). Ele encontra o Claude Code, o Codex, o Gemini CLI e o Antigravity, entrega a cada um o servidor MCP do Druzhe e a skill do Druzhe, instala o native host da extensão e mostra **Connected to your agents** (conectado aos seus agentes). Ali você pode desconectar qualquer um deles.',
           },
           { kind: 'p', text: 'Sem o painel, para scripts e servidores:' },
           {
@@ -121,7 +121,7 @@ export const DOCS_PT_BR: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Reinicie o seu app de agente e peça uma tarefa pequena, só de leitura, por exemplo "qual é a principal notícia em news.ycombinator.com". O Druzhe abre as próprias abas em um grupo de abas "Druzhe", e uma pequena barra verde-azulada mostra o que ele está fazendo, com um botão Parar.',
+            text: 'Reinicie o seu app de agente e peça uma tarefa pequena, só de leitura, por exemplo "qual é a principal notícia em news.ycombinator.com". O Druzhe abre as próprias abas em um grupo de abas "Druzhe", e uma pequena barra verde-azulada mostra o que ele está fazendo, com um botão Stop (parar).',
           },
           { kind: 'code', lang: 'sh', code: 'druzhe status' },
           {
@@ -230,7 +230,7 @@ export const DOCS_PT_BR: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Quando o Druzhe clica ou pressiona uma tecla, ele retém as requisições de saída da página para aquela ação. Leituras (GET, HEAD, OPTIONS) seguem na hora. A primeira requisição que enviaria dados (um POST, o envio de um formulário, uma publicação) espera, e você vê o **método, o site e cada campo com os seus valores reais** antes que ela saia. Senhas e campos que parecem tokens ficam ocultos. **Negar é o padrão**: negue, ou não responda, e nada é enviado ("o clique rodou, nada foi enviado").',
+            text: 'Quando o Druzhe clica ou pressiona uma tecla, ele retém as requisições de saída da página para aquela ação. Leituras (GET, HEAD, OPTIONS) seguem na hora. A primeira requisição que enviaria dados (um POST, o envio de um formulário, uma publicação) espera, e você vê o **método, o site e cada campo com os seus valores reais** antes que ela saia. Senhas e campos que parecem tokens ficam ocultos. **Deny (negar) é o padrão**: negue, ou não responda, e nada é enviado ("o clique rodou, nada foi enviado").',
           },
           {
             kind: 'p',
@@ -252,7 +252,7 @@ export const DOCS_PT_BR: DocsContent = {
           },
           {
             kind: 'p',
-            text: 'Você também pode marcar **Sempre permitir neste site** ou **Sempre perguntar**. As Configurações listam o que o Druzhe memorizou.',
+            text: 'Você também pode marcar **Always allow on this site** (sempre permitir neste site) ou **Always ask** (sempre perguntar). Settings (configurações) lista o que o Druzhe memorizou.',
           },
         ],
       },
@@ -300,7 +300,7 @@ export const DOCS_PT_BR: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'O Druzhe abre as próprias abas em um grupo de abas "Druzhe" e só fecha abas que ele mesmo abriu. Ele usa uma das suas abas apenas quando você a anexa pelo popup, ou quando você ativa **Qualquer aba**. Quem garante isso é a extensão, então o modelo não consegue mudar. Você também pode assumir o controle: use a página você mesmo pelo painel lateral enquanto o Druzhe espera, e depois devolva para ele.',
+            text: 'O Druzhe abre as próprias abas em um grupo de abas "Druzhe" e só fecha abas que ele mesmo abriu. Ele usa uma das suas abas apenas quando você a anexa pelo popup, ou quando você ativa **Any tab** (qualquer aba). Quem garante isso é a extensão, então o modelo não consegue mudar. Você também pode assumir o controle: use a página você mesmo pelo painel lateral enquanto o Druzhe espera, e depois devolva para ele.',
           },
         ],
       },
@@ -310,7 +310,7 @@ export const DOCS_PT_BR: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'O Druzhe nunca resolve CAPTCHAs. Quando aparece um, ele traz a aba para a frente e chama você: uma notificação do Chrome ("O Druzhe precisa de você: resolva a verificação em <site>"), o ícone âmbar e o botão **Ir para a aba** no popup, e um aviso no painel. Resolva, e o Druzhe percebe e continua sozinho; ele espera até 5 minutos.',
+            text: 'O Druzhe nunca resolve CAPTCHAs. Quando aparece um, ele traz a aba para a frente e chama você: uma notificação do Chrome ("Druzhe needs you: solve the check on <site>"), o ícone âmbar e o botão **Go to tab** (ir para a aba) no popup, e um aviso no painel. Resolva, e o Druzhe percebe e continua sozinho; ele espera até 5 minutos.',
           },
         ],
       },

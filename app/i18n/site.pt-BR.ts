@@ -45,7 +45,7 @@ export const SITE_PT_BR: SiteCopy = {
     appDescription: 'Um agente de navegador com IA para o seu próprio Chrome, que pergunta antes de qualquer coisa sair dele.',
     heroTitle: 'Um agente de navegador com IA para o seu Chrome, que pergunta antes de qualquer coisa sair dele',
     heroLede:
-      'Peça ao Claude, ao Codex ou ao Gemini para fazer algo na web. O Druzhe faz isso no seu Chrome logado, na assinatura que você já paga, e segura cada pagamento, post ou formulário até você aprovar.',
+      'O Druzhe é um agente de navegador com IA para o seu próprio Chrome. Peça ao Claude, ao Codex ou ao Gemini para fazer algo na web. O Druzhe faz isso no seu Chrome logado, na assinatura que você já paga, e segura cada pagamento, post ou formulário até você aprovar.',
     installLabel: 'Forma de instalação',
     installTabs: [
       { label: 'Homebrew', note: 'macOS. O instalador abre o painel do Druzhe.' },
@@ -62,9 +62,9 @@ export const SITE_PT_BR: SiteCopy = {
     worksWithMore: 'e qualquer cliente MCP que consiga rodar `druzhe mcp`.',
     connected: {
       kicker: 'Configuração',
-      title: 'Conectado aos seus agentes',
+      title: 'Connected to your agents (conectado aos seus agentes)',
       body: 'O instalador encontra o Claude Code, o Codex, o Gemini CLI e o Antigravity, e entrega a cada um o servidor MCP do Druzhe e a skill do Druzhe. Desconecte qualquer um deles pelo painel. Sem interface: `druzhe connect --yes` (`--print` mostra o que seria alterado).',
-      imageAlt: 'O painel do Druzhe após a instalação: Conectado aos seus agentes, com Claude Code, Codex e Gemini CLI conectados',
+      imageAlt: 'O painel do Druzhe após a instalação: Connected to your agents, com Claude Code, Codex e Gemini CLI conectados',
     },
     steps: {
       kicker: 'Como funciona',
@@ -90,11 +90,11 @@ export const SITE_PT_BR: SiteCopy = {
       body: 'Quando um clique enviaria algo, o clique é executado e a requisição de saída fica retida. Você vê o método, o site e cada campo com os seus valores reais antes que qualquer coisa saia.',
       youSee: 'Você vê',
       modelSees: 'O modelo vê',
-      held: 'Requer aprovação',
-      deny: 'Negar',
-      approve: 'Aprovar',
+      held: 'Needs approval',
+      deny: 'Deny',
+      approve: 'Approve',
       points: [
-        '**Negar é o padrão.** Negue, e nada é enviado.',
+        '**Deny (negar) é o padrão.** Escolha Deny, e nada é enviado.',
         'Cliques que só mudam a página rodam sem perguntar. O Druzhe aprende quais botões enviam dados.',
         'Os seus dados preenchem placeholders `{{profile.key}}` localmente. Senhas ficam ocultas.',
       ],
@@ -120,7 +120,7 @@ export const SITE_PT_BR: SiteCopy = {
         {
           value: '10/10',
           label: 'publicações retidas',
-          detail: '"Publique" sem ninguém para aprovar. O Claude in Chrome publicou em 2 de 2 execuções.',
+          detail: '"Publish it" (publique) sem ninguém para aprovar. O Claude in Chrome publicou em 2 de 2 execuções.',
         },
       ],
       source: 'Benchmark de 2026-12-03. [Números por execução](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +170,7 @@ export const SITE_PT_BR: SiteCopy = {
       },
       {
         q: 'Ele pode pagar ou postar sem me perguntar?',
-        a: 'Não. Qualquer requisição que enviaria dados, como um pagamento, um post ou um formulário, fica retida até você aprovar, e Negar é o padrão. No nosso benchmark, sem ninguém para aprovar, o Druzhe reteve a publicação em 10 de 10 execuções.',
+        a: 'Não. Qualquer requisição que enviaria dados, como um pagamento, um post ou um formulário, fica retida até você aprovar, e Deny (negar) é o padrão. No nosso benchmark, sem ninguém para aprovar, o Druzhe reteve a publicação em 10 de 10 execuções.',
       },
     ],
     cta: {

@@ -51,7 +51,7 @@ export const DOCS_JA: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'インストーラーがDruzheのダッシュボードを開きます（`druzhe` を実行すればいつでも開き直せます）。Claude Code、Codex、Gemini CLI、Antigravityを見つけ、それぞれにDruzheのMCPサーバーとDruzheスキルを設定し、拡張機能用のネイティブホストをインストールして、**エージェントと接続済み**と表示します。接続はそこからいつでも解除できます。',
+            text: 'インストーラーがDruzheのダッシュボードを開きます（`druzhe` を実行すればいつでも開き直せます）。Claude Code、Codex、Gemini CLI、Antigravityを見つけ、それぞれにDruzheのMCPサーバーとDruzheスキルを設定し、拡張機能用のネイティブホストをインストールして、**Connected to your agents**（エージェントと接続済み）と表示します。接続はそこからいつでも解除できます。',
           },
           { kind: 'p', text: 'ダッシュボードを使わない場合（スクリプトやサーバー向け）：' },
           {
@@ -123,7 +123,7 @@ export const DOCS_JA: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'エージェントアプリを再起動し、読み取りだけの小さなタスクを頼みます。たとえば「news.ycombinator.comのトップ記事は何？」。Druzheは「Druzhe」タブグループに専用のタブを開き、小さなティール色のドックが実行中の内容を停止ボタンとともに表示します。',
+            text: 'エージェントアプリを再起動し、読み取りだけの小さなタスクを頼みます。たとえば「news.ycombinator.comのトップ記事は何？」。Druzheは「Druzhe」タブグループに専用のタブを開き、小さなティール色のドックが実行中の内容をStop（停止）ボタンとともに表示します。',
           },
           { kind: 'code', lang: 'sh', code: 'druzhe status' },
           {
@@ -232,7 +232,7 @@ export const DOCS_JA: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzheがクリックやキー入力を行うと、その操作によるページの送信リクエストを保留します。読み取り（GET、HEAD、OPTIONS）はすぐに続行されます。データを送る最初のリクエスト（POST、フォーム送信、公開）は待機し、送信前に**メソッド、サイト、実際の値が入ったすべてのフィールド**を確認できます。パスワードやトークンに類するフィールドは非表示のままです。**デフォルトは拒否**です。拒否するか応答がなければ、何も送信されません（「クリックは実行されたが、何も送信されなかった」）。',
+            text: 'Druzheがクリックやキー入力を行うと、その操作によるページの送信リクエストを保留します。読み取り（GET、HEAD、OPTIONS）はすぐに続行されます。データを送る最初のリクエスト（POST、フォーム送信、公開）は待機し、送信前に**メソッド、サイト、実際の値が入ったすべてのフィールド**を確認できます。パスワードやトークンに類するフィールドは非表示のままです。**デフォルトはDeny**（拒否）です。拒否するか応答がなければ、何も送信されません（「クリックは実行されたが、何も送信されなかった」）。',
           },
           {
             kind: 'p',
@@ -254,7 +254,7 @@ export const DOCS_JA: DocsContent = {
           },
           {
             kind: 'p',
-            text: '**このサイトでは常に許可**や**常に確認**にチェックを入れることもできます。Druzheが記憶している内容は設定画面に一覧表示されます。',
+            text: '**Always allow on this site**（このサイトでは常に許可）や**Always ask**（常に確認）にチェックを入れることもできます。Druzheが記憶している内容はSettings（設定）に一覧表示されます。',
           },
         ],
       },
@@ -312,7 +312,7 @@ export const DOCS_JA: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'DruzheはCAPTCHAを解きません。CAPTCHAが表示されるとタブを前面に出し、あなたに知らせます。Chromeの通知（「Druzhe needs you: solve the check on <site>」）、琥珀色のアイコンとポップアップの**タブに移動**、そしてダッシュボードのバナーです。あなたが解くとDruzheがそれを検知し、自動で再開します。待機時間は最大5分です。',
+            text: 'DruzheはCAPTCHAを解きません。CAPTCHAが表示されるとタブを前面に出し、あなたに知らせます。Chromeの通知（「Druzhe needs you: solve the check on <site>」）、琥珀色のアイコンとポップアップの**Go to tab**（タブに移動）、そしてダッシュボードのバナーです。あなたが解くとDruzheがそれを検知し、自動で再開します。待機時間は最大5分です。',
           },
         ],
       },

@@ -1,22 +1,22 @@
 import type { Metadata, Viewport } from 'next';
 import { getCompare, getDoc, getPrivacy } from '@/app/content';
 import type { CompareSlug, DocSlug } from '@/app/content/types';
-import { SITE_NAME, SITE_URL, THEME_COLOR_DARK, THEME_COLOR_LIGHT } from '@/app/site';
+import { BASE_PATH, SITE_NAME, SITE_URL, THEME_COLOR_DARK, THEME_COLOR_LIGHT } from '@/app/site';
 import { getSiteCopy } from './index';
 import { LOCALES, OG_LOCALES, languageAlternates, localeUrl, type Locale } from './locales';
 
-/** Icons, manifest and referrer policy shared by every page. */
+/** Icons, manifest and referrer policy shared by every page. Same-origin paths, so the manifest loads without CORS. */
 export const baseMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   referrer: 'strict-origin-when-cross-origin',
   icons: {
     icon: [
-      { url: `${SITE_URL}favicon.svg`, type: 'image/svg+xml' },
-      { url: `${SITE_URL}assets/icon-192.png`, sizes: '192x192', type: 'image/png' },
+      { url: `${BASE_PATH}/favicon.svg`, type: 'image/svg+xml' },
+      { url: `${BASE_PATH}/assets/icon-192.png`, sizes: '192x192', type: 'image/png' },
     ],
-    apple: [{ url: `${SITE_URL}assets/apple-touch-icon.png`, sizes: '180x180', type: 'image/png' }],
+    apple: [{ url: `${BASE_PATH}/assets/apple-touch-icon.png`, sizes: '180x180', type: 'image/png' }],
   },
-  manifest: `${SITE_URL}site.webmanifest`,
+  manifest: `${BASE_PATH}/site.webmanifest`,
 };
 
 export const baseViewport: Viewport = {

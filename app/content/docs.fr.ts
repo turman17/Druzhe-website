@@ -123,7 +123,7 @@ export const DOCS_FR: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Redémarrez votre application d’agent, puis demandez une petite tâche en lecture seule, par exemple « quel est l’article en tête de news.ycombinator.com ». Druzhe ouvre ses propres onglets dans un groupe d’onglets « Druzhe », et un petit dock bleu-vert montre ce qu’il fait, avec un bouton Stop.',
+            text: 'Redémarrez votre application d’agent, puis demandez une petite tâche en lecture seule, par exemple « quel est l’article en tête de news.ycombinator.com ». Druzhe ouvre ses propres onglets dans un groupe d’onglets « Druzhe », et un petit dock bleu-vert montre ce qu’il fait, avec un bouton Stop (arrêter).',
           },
           { kind: 'code', lang: 'sh', code: 'druzhe status' },
           {
@@ -232,7 +232,7 @@ export const DOCS_FR: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Quand Druzhe clique ou appuie sur une touche, il retient les requêtes sortantes de la page pour cette action. Les lectures (GET, HEAD, OPTIONS) passent immédiatement. La première requête qui enverrait des données (un POST, l’envoi d’un formulaire, une publication) attend, et vous voyez sa **méthode, son site et chaque champ avec vos vraies valeurs** avant qu’elle ne parte. Les mots de passe et les champs qui ressemblent à des jetons restent masqués. **Refuser est le choix par défaut** : refusez, ou ne répondez pas, et rien n’est envoyé (« le clic s’est exécuté, rien n’a été envoyé »).',
+            text: 'Quand Druzhe clique ou appuie sur une touche, il retient les requêtes sortantes de la page pour cette action. Les lectures (GET, HEAD, OPTIONS) passent immédiatement. La première requête qui enverrait des données (un POST, l’envoi d’un formulaire, une publication) attend, et vous voyez sa **méthode, son site et chaque champ avec vos vraies valeurs** avant qu’elle ne parte. Les mots de passe et les champs qui ressemblent à des jetons restent masqués. **Deny (refuser) est le choix par défaut** : refusez, ou ne répondez pas, et rien n’est envoyé (« le clic s’est exécuté, rien n’a été envoyé »).',
           },
           {
             kind: 'p',
@@ -254,7 +254,7 @@ export const DOCS_FR: DocsContent = {
           },
           {
             kind: 'p',
-            text: 'Vous pouvez aussi cocher **Always allow on this site** ou **Always ask**. Les réglages listent ce que Druzhe a mémorisé.',
+            text: 'Vous pouvez aussi cocher **Always allow on this site** ou **Always ask**. Settings (réglages) liste ce que Druzhe a mémorisé.',
           },
         ],
       },

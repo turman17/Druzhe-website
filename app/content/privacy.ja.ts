@@ -17,9 +17,9 @@ export const PRIVACY_JA: PrivacyPage = {
         {
           kind: 'list',
           items: [
-            '**Druzheが使えるタブのページ内容**（Druzheが開いたタブ、あなたが割り当てたタブ、または「Any tab」をオンにした場合はすべてのタブ）：エージェントがタスクに必要とするアクセシビリティツリー、テキスト、スクリーンショット、ネットワークリクエスト。Chromeのdebugger APIを通じて取得します。',
-            '**承認のために保留されたリクエスト**：操作によって送信されるリクエストのメソッド、アドレス、読み取れるフォームフィールド。送信前にあなたに表示されます。プロフィールの値はマスクされ、パスワードやトークンに類するフィールドは非表示になります。',
-            '**設定**：「Any tab」スイッチ（`chrome.storage.local`）と、あなたが割り当てたタブ（`chrome.storage.session`、Chromeを閉じると消去）。',
+            '**Page content of tabs Druzhe may use**（Druzheが使えるタブのページ内容。Druzheが開いたタブ、あなたが割り当てたタブ、または「Any tab」をオンにした場合はすべてのタブ）：エージェントがタスクに必要とするアクセシビリティツリー、テキスト、スクリーンショット、ネットワークリクエスト。Chromeのdebugger APIを通じて取得します。',
+            '**Requests held for your approval**（承認のために保留されたリクエスト）：操作によって送信されるリクエストのメソッド、アドレス、読み取れるフォームフィールド。送信前にあなたに表示されます。プロフィールの値はマスクされ、パスワードやトークンに類するフィールドは非表示になります。',
+            '**Settings**（設定）：「Any tab」スイッチ（`chrome.storage.local`）と、あなたが割り当てたタブ（`chrome.storage.session`、Chromeを閉じると消去）。',
           ],
         },
       ],

@@ -82,8 +82,9 @@ export function techArticle(a: {
     dateModified: a.dateModified,
     inLanguage: LOCALE_TAGS[a.locale],
     image: a.image,
-    author: { '@id': ORG_ID },
-    publisher: { '@id': ORG_ID },
-    about: { '@id': APP_ID },
+    // The full Organization and SoftwareApplication nodes live on the home page; keep these resolvable here
+    author: { '@type': 'Organization', '@id': ORG_ID, name: SITE_NAME, url: SITE_URL },
+    publisher: { '@type': 'Organization', '@id': ORG_ID, name: SITE_NAME, url: SITE_URL, logo: `${SITE_URL}assets/icon-512.png` },
+    about: { '@type': 'SoftwareApplication', '@id': APP_ID, name: SITE_NAME, url: SITE_URL },
   };
 }

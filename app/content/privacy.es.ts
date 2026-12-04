@@ -16,9 +16,9 @@ export const PRIVACY_ES: PrivacyPage = {
         {
           kind: 'list',
           items: [
-            '**Contenido de las pestañas que Druzhe puede usar** (pestañas que abrió, pestañas que adjuntaste o todas si activas «Cualquier pestaña»): el árbol de accesibilidad, el texto, las capturas de pantalla y las solicitudes de red que el agente necesita para hacer tu tarea, a través de la API de depuración de Chrome.',
-            '**Solicitudes retenidas para tu aprobación**: el método, la dirección y los campos legibles del formulario de una solicitud que enviaría una acción, que se te muestran antes de enviarla. Los valores de tu perfil aparecen enmascarados y los campos con aspecto de contraseña o token se ocultan.',
-            '**Configuración**: el interruptor «Cualquier pestaña» (`chrome.storage.local`) y qué pestañas adjuntaste (`chrome.storage.session`, que se borra al cerrar Chrome).',
+            '**Page content of tabs Druzhe may use** (contenido de las pestañas que Druzhe puede usar: pestañas que abrió, pestañas que adjuntaste o todas si activas «Any tab»): el árbol de accesibilidad, el texto, las capturas de pantalla y las solicitudes de red que el agente necesita para hacer tu tarea, a través de la API de depuración de Chrome.',
+            '**Requests held for your approval** (solicitudes retenidas para tu aprobación): el método, la dirección y los campos legibles del formulario de una solicitud que enviaría una acción, que se te muestran antes de enviarla. Los valores de tu perfil aparecen enmascarados y los campos con aspecto de contraseña o token se ocultan.',
+            '**Settings** (configuración): el interruptor «Any tab» (`chrome.storage.local`) y qué pestañas adjuntaste (`chrome.storage.session`, que se borra al cerrar Chrome).',
           ],
         },
       ],

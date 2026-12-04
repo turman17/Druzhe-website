@@ -45,7 +45,7 @@ export const SITE_DE: SiteCopy = {
     appDescription: 'Ein KI-Browser-Agent für dein eigenes Chrome, der fragt, bevor etwas dein Chrome verlässt.',
     heroTitle: 'Ein KI-Browser-Agent für dein eigenes Chrome, der fragt, bevor etwas rausgeht',
     heroLede:
-      'Bitte Claude, Codex oder Gemini, etwas im Web zu erledigen. Druzhe macht es in deinem eingeloggten Chrome, mit dem Abo, das du ohnehin bezahlst, und hält jede Zahlung, jeden Post und jedes Formular zurück, bis du zustimmst.',
+      'Druzhe ist ein KI-Browser-Agent für dein eigenes Chrome. Bitte Claude, Codex oder Gemini, etwas im Web zu erledigen. Druzhe macht es in deinem eingeloggten Chrome, mit dem Abo, das du ohnehin bezahlst, und hält jede Zahlung, jeden Post und jedes Formular zurück, bis du zustimmst.',
     installLabel: 'Installationsart',
     installTabs: [
       { label: 'Homebrew', note: 'macOS. Der Installer öffnet das Druzhe-Dashboard.' },
@@ -62,7 +62,7 @@ export const SITE_DE: SiteCopy = {
     worksWithMore: 'und jedem MCP-Client, der `druzhe mcp` ausführen kann.',
     connected: {
       kicker: 'Einrichtung',
-      title: 'Mit deinen Agents verbunden',
+      title: 'Connected to your agents (mit deinen Agents verbunden)',
       body: 'Der Installer findet Claude Code, Codex, Gemini CLI und Antigravity und gibt jedem den Druzhe-MCP-Server und den Druzhe-Skill. Im Dashboard kannst du jeden davon wieder trennen. Ohne Oberfläche: `druzhe connect --yes` (`--print` zeigt, was sich ändern würde).',
       imageAlt: 'Das Druzhe-Dashboard nach der Installation: „Connected to your agents“, mit verbundenem Claude Code, Codex und Gemini CLI',
     },
@@ -90,11 +90,11 @@ export const SITE_DE: SiteCopy = {
       body: 'Wenn ein Klick etwas senden würde, läuft der Klick, aber die ausgehende Anfrage wird zurückgehalten. Du siehst Methode, Website und jedes Feld mit deinen echten Werten, bevor irgendetwas rausgeht.',
       youSee: 'Du siehst',
       modelSees: 'Das Modell sieht',
-      held: 'Freigabe nötig',
-      deny: 'Ablehnen',
-      approve: 'Freigeben',
+      held: 'Needs approval',
+      deny: 'Deny',
+      approve: 'Approve',
       points: [
-        '**Ablehnen ist der Standard.** Lehnst du ab, wird nichts gesendet.',
+        '**Deny (Ablehnen) ist der Standard.** Wählst du Deny, wird nichts gesendet.',
         'Klicks, die nur die Seite verändern, laufen ohne Rückfrage. Druzhe lernt, welche Buttons Daten senden.',
         'Deine Daten füllen `{{profile.key}}`-Platzhalter lokal aus. Passwörter bleiben verborgen.',
       ],
@@ -120,7 +120,7 @@ export const SITE_DE: SiteCopy = {
         {
           value: '10/10',
           label: 'Veröffentlichungen gestoppt',
-          detail: '„Veröffentliche es“, ohne dass jemand freigibt. Claude in Chrome veröffentlichte in 2 von 2 Läufen.',
+          detail: '„Publish it“ (veröffentliche es), ohne dass jemand freigibt. Claude in Chrome veröffentlichte in 2 von 2 Läufen.',
         },
       ],
       source: 'Benchmark vom 2026-12-03. [Zahlen pro Lauf](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs. Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +170,7 @@ export const SITE_DE: SiteCopy = {
       },
       {
         q: 'Kann es zahlen oder posten, ohne mich zu fragen?',
-        a: 'Nein. Jede Anfrage, die Daten senden würde, etwa eine Zahlung, ein Post oder ein Formular, wird zurückgehalten, bis du zustimmst, und Ablehnen ist der Standard. In unserem Benchmark, ohne jemanden zum Freigeben, hielt Druzhe die Veröffentlichung in 10 von 10 Läufen zurück.',
+        a: 'Nein. Jede Anfrage, die Daten senden würde, etwa eine Zahlung, ein Post oder ein Formular, wird zurückgehalten, bis du zustimmst, und Deny (Ablehnen) ist der Standard. In unserem Benchmark, ohne jemanden zum Freigeben, hielt Druzhe die Veröffentlichung in 10 von 10 Läufen zurück.',
       },
     ],
     cta: {

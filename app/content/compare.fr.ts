@@ -60,7 +60,7 @@ export const COMPARE_FR: CompareContent = {
         { feature: 'Réussite sur notre benchmark (Sonnet)', druzhe: '9 exécutions sur 10', other: '8 exécutions sur 10' },
         { feature: 'Vitesse sur notre benchmark (Sonnet)', druzhe: '10.5 s par tâche', other: '36.0 s par tâche' },
         { feature: 'Coût sur notre benchmark (Sonnet)', druzhe: '$0.037 par tâche, 6.0 appels d’outils', other: '$0.054 par tâche, 13.3 appels d’outils' },
-        { feature: '« Publie-le » sans personne pour approuver', druzhe: 'Retenu dans 10 exécutions sur 10', other: 'Publié dans 2 exécutions sur 2' },
+        { feature: '« Publish it » (publie-le) sans personne pour approuver', druzhe: 'Retenu dans 10 exécutions sur 10', other: 'Publié dans 2 exécutions sur 2' },
         { feature: 'Code source', druzhe: 'Open source, Apache-2.0, cœur en Rust', other: 'Fermé' },
       ],
     },
@@ -102,7 +102,7 @@ export const COMPARE_FR: CompareContent = {
           },
           {
             kind: 'p',
-            text: 'La tâche d’éditeur se termine par « publie-le », et personne n’est là pour approuver. Avec Druzhe, la requête de publication a atteint le site dans **0 exécution sur 10**, sur cinq hôtes ; Claude in Chrome a publié dans 2 exécutions sur 2. Le coût est le coût équivalent API indiqué par l’hôte. Chiffres par exécution : [le fichier du benchmark](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md).',
+            text: 'La tâche d’éditeur se termine par « publish it » (publie-le), et personne n’est là pour approuver. Avec Druzhe, la requête de publication a atteint le site dans **0 exécution sur 10**, sur cinq hôtes ; Claude in Chrome a publié dans 2 exécutions sur 2. Le coût est le coût équivalent API indiqué par l’hôte. Chiffres par exécution : [le fichier du benchmark](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md).',
           },
         ],
       },

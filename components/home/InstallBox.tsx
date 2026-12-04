@@ -2,13 +2,7 @@
 
 import { useId, useRef, useState, type KeyboardEvent } from 'react';
 import CopyButton from '@/components/CopyButton';
-
-/** In the order of `tabs` in the home copy: brew, curl, npx. Commands are never translated. */
-const COMMANDS = [
-  'brew install turman17/tap/druzhe',
-  'curl -fsSL https://raw.githubusercontent.com/turman17/druzhe/main/install.sh | sh',
-  'npx -y druzhe',
-];
+import { INSTALL_COMMANDS as COMMANDS } from '@/app/site';
 
 type Props = {
   label: string;
@@ -56,7 +50,7 @@ export default function InstallBox({ label, tabs, copy, copied }: Props) {
       </div>
       <div role="tabpanel" id={`${id}-panel`} aria-labelledby={`${id}-tab-${active}`}>
         <div className="cmd">
-          <code>{COMMANDS[active]}</code>
+          <code tabIndex={0}>{COMMANDS[active]}</code>
           <CopyButton text={COMMANDS[active]} copy={copy} copied={copied} />
         </div>
         <p className="install-note">{tabs[active].note}</p>

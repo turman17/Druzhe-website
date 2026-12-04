@@ -51,7 +51,7 @@ export const DOCS_ZH_CN: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: '安装程序会打开 Druzhe 控制台（随时运行 `druzhe` 可再次打开）。它会找到 Claude Code、Codex、Gemini CLI 和 Antigravity，为每一个配置 Druzhe MCP 服务器和 Druzhe skill，为扩展安装原生主机（native host），并显示**已连接到你的代理**。你可以在那里断开其中任何一个。',
+            text: '安装程序会打开 Druzhe 控制台（随时运行 `druzhe` 可再次打开）。它会找到 Claude Code、Codex、Gemini CLI 和 Antigravity，为每一个配置 Druzhe MCP 服务器和 Druzhe skill，为扩展安装原生主机（native host），并显示**Connected to your agents**（已连接到你的代理）。你可以在那里断开其中任何一个。',
           },
           { kind: 'p', text: '不使用控制台时（适用于脚本和服务器）：' },
           {
@@ -123,7 +123,7 @@ export const DOCS_ZH_CN: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: '重启你的代理应用，然后让它做一个只读的小任务，例如“news.ycombinator.com 上排第一的新闻是什么”。Druzhe 会在名为“Druzhe”的标签页组中打开自己的标签页，一个蓝绿色的小悬浮栏会显示它正在做什么，并带有停止按钮。',
+            text: '重启你的代理应用，然后让它做一个只读的小任务，例如“news.ycombinator.com 上排第一的新闻是什么”。Druzhe 会在名为“Druzhe”的标签页组中打开自己的标签页，一个蓝绿色的小悬浮栏会显示它正在做什么，并带有 Stop（停止）按钮。',
           },
           { kind: 'code', lang: 'sh', code: 'druzhe status' },
           {
@@ -232,7 +232,7 @@ export const DOCS_ZH_CN: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzhe 点击或按键时，会拦下该操作引发的页面外发请求。读取类请求（GET、HEAD、OPTIONS）立即放行。第一个会发送数据的请求（POST、表单提交、发布）会等待，在它发出之前，你会看到它的**方法、网站，以及每个字段里你的真实值**。密码和类似令牌的字段始终隐藏。**默认是拒绝**：拒绝或无人回应，就什么都不会发出（“点击已执行，未发送任何内容”）。',
+            text: 'Druzhe 点击或按键时，会拦下该操作引发的页面外发请求。读取类请求（GET、HEAD、OPTIONS）立即放行。第一个会发送数据的请求（POST、表单提交、发布）会等待，在它发出之前，你会看到它的**方法、网站，以及每个字段里你的真实值**。密码和类似令牌的字段始终隐藏。**默认是 Deny**（拒绝）：拒绝或无人回应，就什么都不会发出（“点击已执行，未发送任何内容”）。',
           },
           {
             kind: 'p',
@@ -254,7 +254,7 @@ export const DOCS_ZH_CN: DocsContent = {
           },
           {
             kind: 'p',
-            text: '你也可以勾选**在此网站上始终允许**或**始终询问**。设置中会列出 Druzhe 记住的内容。',
+            text: '你也可以勾选**Always allow on this site**（在此网站上始终允许）或**Always ask**（始终询问）。Settings（设置）中会列出 Druzhe 记住的内容。',
           },
         ],
       },
@@ -302,7 +302,7 @@ export const DOCS_ZH_CN: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzhe 在名为“Druzhe”的标签页组中打开自己的标签页，并且只关闭它自己打开的标签页。只有当你在弹出窗口中附加某个标签页，或开启**任意标签页**时，它才会使用你的标签页。这由扩展强制执行，模型无法更改。你也可以接管：在侧边栏中亲自操作页面，Druzhe 等待，完成后再交还给它。',
+            text: 'Druzhe 在名为“Druzhe”的标签页组中打开自己的标签页，并且只关闭它自己打开的标签页。只有当你在弹出窗口中附加某个标签页，或开启**Any tab**（任意标签页）时，它才会使用你的标签页。这由扩展强制执行，模型无法更改。你也可以接管：在侧边栏中亲自操作页面，Druzhe 等待，完成后再交还给它。',
           },
         ],
       },
@@ -312,7 +312,7 @@ export const DOCS_ZH_CN: DocsContent = {
         blocks: [
           {
             kind: 'p',
-            text: 'Druzhe 从不破解 CAPTCHA。出现 CAPTCHA 时，它会把该标签页切到前台并通知你：一条 Chrome 通知（“Druzhe needs you: solve the check on <site>”）、琥珀色图标和弹出窗口中的**转到标签页**，以及控制台上的横幅。你完成验证后，Druzhe 会察觉并自动继续；它最多等待 5 分钟。',
+            text: 'Druzhe 从不破解 CAPTCHA。出现 CAPTCHA 时，它会把该标签页切到前台并通知你：一条 Chrome 通知（“Druzhe needs you: solve the check on <site>”）、琥珀色图标和弹出窗口中的**Go to tab**（转到标签页），以及控制台上的横幅。你完成验证后，Druzhe 会察觉并自动继续；它最多等待 5 分钟。',
           },
         ],
       },

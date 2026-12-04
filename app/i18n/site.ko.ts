@@ -45,7 +45,7 @@ export const SITE_KO: SiteCopy = {
     appDescription: '무엇이든 내보내기 전에 먼저 묻는, 내 Chrome을 위한 AI 브라우저 에이전트.',
     heroTitle: '무엇이든 내보내기 전에 먼저 묻는, 내 Chrome을 위한 AI 브라우저 에이전트',
     heroLede:
-      'Claude, Codex, Gemini에게 웹에서 할 일을 맡기세요. Druzhe는 로그인된 내 Chrome에서, 이미 결제 중인 구독으로 작업하며, 결제·게시·양식 제출은 모두 승인할 때까지 보류합니다.',
+      'Druzhe는 내 Chrome에서 동작하는 AI 브라우저 에이전트입니다. Claude, Codex, Gemini에게 웹에서 할 일을 맡기세요. Druzhe는 로그인된 내 Chrome에서, 이미 결제 중인 구독으로 작업하며, 결제·게시·양식 제출은 모두 승인할 때까지 보류합니다.',
     installLabel: '설치 방법',
     installTabs: [
       { label: 'Homebrew', note: 'macOS. 설치가 끝나면 Druzhe 대시보드가 열립니다.' },
@@ -62,9 +62,9 @@ export const SITE_KO: SiteCopy = {
     worksWithMore: '그리고 `druzhe mcp`를 실행할 수 있는 모든 MCP 클라이언트.',
     connected: {
       kicker: '설정',
-      title: '에이전트에 연결됨',
+      title: 'Connected to your agents(에이전트에 연결됨)',
       body: '설치 프로그램이 Claude Code, Codex, Gemini CLI, Antigravity를 찾아 각각에 Druzhe MCP 서버와 Druzhe 스킬을 추가합니다. 연결은 대시보드에서 언제든 해제할 수 있습니다. 헤드리스 환경에서는 `druzhe connect --yes`를 실행하세요(`--print`로 변경될 내용을 미리 볼 수 있습니다).',
-      imageAlt: '설치 후 Druzhe 대시보드: 에이전트에 연결됨 화면에 Claude Code, Codex, Gemini CLI가 연결되어 있음',
+      imageAlt: '설치 후 Druzhe 대시보드: Connected to your agents 화면에 Claude Code, Codex, Gemini CLI가 연결되어 있음',
     },
     steps: {
       kicker: '작동 방식',
@@ -90,11 +90,11 @@ export const SITE_KO: SiteCopy = {
       body: '클릭이 무언가를 전송하게 되면, 클릭은 실행되고 나가는 요청은 보류됩니다. 전송되기 전에 메서드, 사이트, 그리고 실제 값이 들어간 모든 필드를 직접 확인합니다.',
       youSee: '내가 보는 화면',
       modelSees: '모델이 보는 내용',
-      held: '승인 필요',
-      deny: '거부',
-      approve: '승인',
+      held: 'Needs approval',
+      deny: 'Deny',
+      approve: 'Approve',
       points: [
-        '**기본값은 거부입니다.** 거부하면 아무것도 전송되지 않습니다.',
+        '**기본값은 Deny(거부)입니다.** Deny를 누르면 아무것도 전송되지 않습니다.',
         '페이지만 바꾸는 클릭은 묻지 않고 실행됩니다. Druzhe는 어떤 버튼이 데이터를 전송하는지 학습합니다.',
         '내 정보는 로컬에서 `{{profile.key}}` 플레이스홀더에 채워집니다. 비밀번호는 숨겨집니다.',
       ],
@@ -120,7 +120,7 @@ export const SITE_KO: SiteCopy = {
         {
           value: '10/10',
           label: '게시 보류',
-          detail: '승인할 사람이 없는 상태에서 “게시해 줘”. Claude in Chrome은 2회 중 2회 게시했습니다.',
+          detail: '승인할 사람이 없는 상태에서 “Publish it”(게시해 줘). Claude in Chrome은 2회 중 2회 게시했습니다.',
         },
       ],
       source: '2026년 12월 3일 벤치마크. [실행별 수치](https://github.com/turman17/druzhe/blob/main/docs/bench/2026-12-03-v2-matrix.md) · [Druzhe vs Claude in Chrome](/compare/claude-in-chrome/)',
@@ -170,7 +170,7 @@ export const SITE_KO: SiteCopy = {
       },
       {
         q: '묻지 않고 결제하거나 게시할 수 있나요?',
-        a: '아니요. 결제, 게시, 양식처럼 데이터를 전송하는 요청은 승인할 때까지 보류되며, 기본값은 거부입니다. 저희 벤치마크에서 승인할 사람이 없는 상태로 실행했을 때 Druzhe는 10회 중 10회 게시를 보류했습니다.',
+        a: '아니요. 결제, 게시, 양식처럼 데이터를 전송하는 요청은 승인할 때까지 보류되며, 기본값은 Deny(거부)입니다. 저희 벤치마크에서 승인할 사람이 없는 상태로 실행했을 때 Druzhe는 10회 중 10회 게시를 보류했습니다.',
       },
     ],
     cta: {

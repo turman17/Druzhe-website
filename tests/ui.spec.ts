@@ -32,3 +32,38 @@ test('language switcher links to the same page in another locale', async ({ page
   await expect(page).toHaveURL(/\/Druzhe-website\/ja\/docs\/safety\/$/);
   expect(await page.getAttribute('html', 'lang')).toBe('ja');
 });
+
+test('keyboard alone works the language menu, install tabs, copy, FAQ and theme toggle', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto('');
+
+  const lang = page.locator('details.lang');
+  await lang.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await expect(lang).toHaveAttribute('open', '');
+  await page.keyboard.press('Escape');
+  await expect(lang).not.toHaveAttribute('open', '');
+  await expect(lang.locator('summary')).toBeFocused();
+
+  await page.getByRole('button', { name: 'Toggle dark mode' }).focus();
+  await page.keyboard.press('Enter');
+  expect(await page.getAttribute('html', 'data-theme')).toBe('dark');
+
+  const tabs = page.getByRole('tablist').first().getByRole('tab');
+  await tabs.first().focus();
+  await page.keyboard.press('ArrowRight');
+  await expect(tabs.nth(1)).toBeFocused();
+  await expect(tabs.nth(1)).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('.cmd code').first()).toContainText('curl');
+
+  const copyBtn = page.locator('.install .copy-btn').first();
+  await copyBtn.focus();
+  await page.keyboard.press('Enter');
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toContain('curl -fsSL');
+
+  const faq = page.locator('.faq details, details:has(> summary)').filter({ hasText: 'Is Druzhe free?' }).first();
+  await faq.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await expect(faq).toHaveAttribute('open', '');
+});
