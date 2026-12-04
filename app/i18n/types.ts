@@ -50,7 +50,11 @@ export type SiteCopy = {
     body: string;
     back: string;
   };
-  /** Landing page (B1 extends this with its sections). */
+  /**
+   * Landing page. Product names, commands, bench figures and the sample request stay in
+   * components/home/*; only prose lives here. Rich links may use site paths like `(/privacy/)`;
+   * HomePage prefixes them with the base path and locale.
+   */
   home: {
     /** ≤ 60 chars */
     metaTitle: string;
@@ -62,8 +66,50 @@ export type SiteCopy = {
     heroTitle: string;
     /** rich */
     heroLede: string;
+    /** Accessible name of the install-method tabs */
+    installLabel: string;
+    /** One label and one note per install method, in the order brew, curl, npx */
+    installTabs: { label: string; note: string }[];
+    addToChrome: string;
+    github: string;
+    /** Accessible description of the demo video */
+    videoLabel: string;
+    videoPlay: string;
+    videoPause: string;
+    worksWith: string;
+    /** rich, follows the list of agents */
+    worksWithMore: string;
+    connected: { kicker: string; title: string; /** rich */ body: string; imageAlt: string };
+    steps: { kicker: string; title: string; items: { title: string; /** rich */ body: string }[] };
+    approvals: {
+      kicker: string;
+      title: string;
+      /** rich */
+      body: string;
+      youSee: string;
+      modelSees: string;
+      /** Badge on the held request, e.g. "Needs approval" */
+      held: string;
+      deny: string;
+      approve: string;
+      /** rich */
+      points: string[];
+    };
+    flows: { kicker: string; title: string; /** rich */ body: string; items: { title: string; /** rich */ body: string }[] };
+    numbers: {
+      kicker: string;
+      title: string;
+      /** rich */
+      body: string;
+      /** In order: speed, cost, tool calls, held publish. `detail` is rich. */
+      stats: { value: string; label: string; detail: string }[];
+      /** rich, links to the bench file */
+      source: string;
+    };
+    safety: { kicker: string; title: string; /** rich */ items: string[]; /** rich */ more: string };
     faqTitle: string;
     /** `a` is rich */
     faq: { q: string; a: string }[];
+    cta: { title: string; /** rich */ body: string };
   };
 };
