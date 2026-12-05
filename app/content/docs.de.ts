@@ -39,7 +39,7 @@ export const DOCS_DE: DocsContent = {
         heading: '1. Programm installieren',
         blocks: [
           { kind: 'p', text: '**macOS** mit Homebrew:' },
-          { kind: 'code', lang: 'sh', code: 'brew install turman17/tap/druzhe' },
+          { kind: 'code', lang: 'sh', code: 'brew trust turman17/tap\nbrew install turman17/tap/druzhe' },
           { kind: 'p', text: '**Linux** oder macOS ohne Homebrew:' },
           { kind: 'code', lang: 'sh', code: 'curl -fsSL https://raw.githubusercontent.com/turman17/druzhe/main/install.sh | sh' },
           { kind: 'p', text: '**Mit Node.js** kannst du die Installation überspringen und jeden Befehl über npx starten:' },

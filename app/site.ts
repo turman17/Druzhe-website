@@ -10,7 +10,7 @@ export const SITE_UPDATED = '2026-12-04';
 
 /** In the order of `installTabs` in the home copy: brew, curl, npx. Commands are never translated. */
 export const INSTALL_COMMANDS = [
-  'brew install turman17/tap/druzhe',
+  'brew trust turman17/tap; brew install turman17/tap/druzhe',
   'curl -fsSL https://raw.githubusercontent.com/turman17/druzhe/main/install.sh | sh',
   'npx -y druzhe',
 ];

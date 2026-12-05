@@ -38,7 +38,7 @@ export const DOCS_JA: DocsContent = {
         heading: '1. プログラムをインストール',
         blocks: [
           { kind: 'p', text: '**macOS**（Homebrew）：' },
-          { kind: 'code', lang: 'sh', code: 'brew install turman17/tap/druzhe' },
+          { kind: 'code', lang: 'sh', code: 'brew trust turman17/tap\nbrew install turman17/tap/druzhe' },
           { kind: 'p', text: '**Linux**、またはHomebrewのないmacOS：' },
           { kind: 'code', lang: 'sh', code: 'curl -fsSL https://raw.githubusercontent.com/turman17/druzhe/main/install.sh | sh' },
           { kind: 'p', text: '**Node.jsがあれば**インストールは不要で、どのコマンドもnpx経由で実行できます。' },

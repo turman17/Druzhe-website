@@ -38,7 +38,7 @@ export const DOCS_ZH_CN: DocsContent = {
         heading: '1. 安装程序',
         blocks: [
           { kind: 'p', text: '**macOS**，使用 Homebrew：' },
-          { kind: 'code', lang: 'sh', code: 'brew install turman17/tap/druzhe' },
+          { kind: 'code', lang: 'sh', code: 'brew trust turman17/tap\nbrew install turman17/tap/druzhe' },
           { kind: 'p', text: '**Linux**，或未安装 Homebrew 的 macOS：' },
           { kind: 'code', lang: 'sh', code: 'curl -fsSL https://raw.githubusercontent.com/turman17/druzhe/main/install.sh | sh' },
           { kind: 'p', text: '**有 Node.js** 的话可以免安装，通过 npx 运行任何命令：' },

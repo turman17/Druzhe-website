@@ -36,7 +36,7 @@ export const DOCS_KO: DocsContent = {
         heading: '1. 프로그램 설치',
         blocks: [
           { kind: 'p', text: 'Homebrew가 있는 **macOS**:' },
-          { kind: 'code', lang: 'sh', code: 'brew install turman17/tap/druzhe' },
+          { kind: 'code', lang: 'sh', code: 'brew trust turman17/tap\nbrew install turman17/tap/druzhe' },
           { kind: 'p', text: '**Linux**, 또는 Homebrew가 없는 macOS:' },
           { kind: 'code', lang: 'sh', code: 'curl -fsSL https://raw.githubusercontent.com/turman17/druzhe/main/install.sh | sh' },
           { kind: 'p', text: '**Node.js가 있다면** 설치 없이 npx로 모든 명령을 실행할 수 있습니다.' },
